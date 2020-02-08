@@ -3,7 +3,7 @@ test
 
 
 
-[**Koding**](https://github.com/Bakti-Siregar/Statistik-Bisnis) **<<~>>** [**Pendahuluan R**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/A~Pendahuluan-R)
+[**Data Kualitatif**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/B~Data-Kualitatif) **<<~>>** [**Proses Numerik**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/D~Proses-Numerik)
 
 # Penulis:
 Bakti Siregar, M.Sc <br>
