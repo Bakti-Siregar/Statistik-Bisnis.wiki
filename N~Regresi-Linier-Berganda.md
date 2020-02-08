@@ -1,7 +1,7 @@
 test
 
 
-[**Regresi Linier Sederhana**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/M~Regresi-Linier-Sederhana) **<<~>>** [**Pendahuluan R**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/A~Pendahuluan-R)
+[**Regresi Linier Sederhana**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/M~Regresi-Linier-Sederhana) **<<~>>** [**Regresi Logistik**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/O~Regresi-Logistik)
 
 # Penulis:
 Bakti Siregar, M.Sc <br>
