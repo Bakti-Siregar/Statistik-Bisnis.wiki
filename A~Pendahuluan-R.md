@@ -9,6 +9,10 @@ Pada bab ini kita akan mencoba memahami konsep dasar penggunaan R. Materi yang a
 
 # Operasi Aljabar
 
+Setelah anda membuka R di PC anda, ada konsol yang menunggu input dengan simbol (>), seperti terlihat berikut ini:
+![Konsol R](Konsol-R.png)
+
+Anda dapat memasukkan angka dan melakukan perhitungan.
 
 
 
