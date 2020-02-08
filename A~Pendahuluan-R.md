@@ -15,12 +15,18 @@ Setelah anda membuka R di PC anda, ada konsol yang menunggu input dengan simbol 
 
 Beberapa operasi aljabar dasar didalam **R**,
 
+<center>
 | Operasi Aljabar|  Koding R   |  Contoh |  Hasil   |
 |----------------|:-----------:|--------:| --------:|
 | Penjumlahan (+)|     +       |   3+2   |    5     |
 | Pengurangan (-)|     -       |   3-2   |    1     |
 | Perkalian ($x$)|     *       |   3*2   |    6     |
 | Pembagian  (:) |     /       |   3/2   |    1.5   |
+</center>
+
+
+
+
 
 [**Home**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki) **<<~>>** [**Data Kualitatif**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/B~Data-Kualitatif)
 
