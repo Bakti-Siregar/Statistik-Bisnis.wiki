@@ -8,7 +8,7 @@
 * [Estimasi Interval]()
 * [Pengujian Hipotesis]()
 * [Kesalahan Tipe II]()
-* [Inferensi Tentang Dua Populasi]()
+* [Inferensi Dua Populasi]()
 * [Goodness of Fit]()
 * [Analisis Variansi]()
 * [Metode Non-parametrik]()
