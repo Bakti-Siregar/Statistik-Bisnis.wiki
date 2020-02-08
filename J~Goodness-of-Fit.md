@@ -1,7 +1,7 @@
 test
 
 
-[**Koding**](https://github.com/Bakti-Siregar/Statistik-Bisnis) **<<~>>** [**Pendahuluan R**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/A~Pendahuluan-R)
+[**Inferensi Dua Populasi**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/I~Inferensi-Dua-Populasi) **<<~>>** [**Analisis Variansi**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/K~Analisis-Variansi)
 
 # Penulis:
 Bakti Siregar, M.Sc <br>
