@@ -1,7 +1,7 @@
 Pada bab ini kita akan mencoba memahami konsep dasar penggunaan R. Materi yang akan dibahas adalah sebagai Berikut: 
 
 * [Operasi Aljabar](https://www.advernesia.com/blog/matematika/operasi-hitung/)
-* [Hukum asosiatif, komutatif dan distributif](https://idschool.net/smp/operasi-hitung-bentuk-aljabar/)
+* [Hukum Asosiatif, Komutatif dan Distributif](https://idschool.net/smp/operasi-hitung-bentuk-aljabar/)
 * [Tipe Data]()
 * [Vektor]()
 * [Matriks]()
@@ -14,18 +14,27 @@ Setelah anda membuka R di PC anda, ada konsol yang menunggu input dengan simbol 
 
 ![Konsol R](https://raw.githubusercontent.com/Bakti-Siregar/Statistik-Bisnis/master/Images/Konsol-R.svg)
 
-Beberapa operasi aljabar dasar didalam **R**,
+Operasi hitung bilangan pada dasarnya dibedakan menjadi 4 jenis operasi hitung dasar. Keempat operasi hitung dasar bilangan tersebut disebut operasi aritmatika. Terdapat juga 3 operasi hitung lain yang sering digunakan yaitu perpangkatan, akar, dan tanda kurung. Berikut digunakan bilangan bulat sebagai contoh dari operasi hitung tersebut didalam **R**,
 
-| Operasi Aljabar|  Koding R   |      Contoh      |  Hasil   |
-|:--------------:|:-----------:|:----------------:| :-------:|
-| Penjumlahan (+)|     +       |        3+2       |    5     |
-| Pengurangan (-)|     -       |        3-2       |    1     |
-| Perkalian (x)  |     *       |        3*2       |    6     |
-| Pembagian  (:) |     /       |        3/2       |    1.5   |
-| Tanda Kurung ()|    ()       | (7 + 8) × (4 - 2)|   15 × 2 |
+| Operasi Aljabar|  Koding R   |      Contoh          |  Hasil   |
+|:--------------:|:-----------:|:--------------------:| :-------:|
+| Penjumlahan    |     +       |        3+2           |    5     |
+| Pengurangan    |     -       |        3-2           |    1     |
+| Perkalian      |     *       |        3*2           |    6     |
+| Pembagian      |     /       |        3/2           |    1.5   |
+| Tanda Kurung   |    ()       |  (7 + 8) × (4 - 2)   |   15 × 2 |
+| Perpangkatan   |     ^       |          3^2         |   3x3x3  |
+| Operasi Akar   |   sqrt()    |sqrt(9) atau (9)^(1/2)|     3    |  
 
+# Hukum Asosiatif, Komutatif dan Distributif
 
+Operasi hitung bentuk aljabar dapat berupa perkalian satu suku dengan dua suku, perkalian dua suku dengan dua suku dua, pembagian bentuk aljabar, dan perpangkatan bentuk aljabar. Sebelum memahami lebih jauh tentang operasi hitung bentuk aljabar, perlu dipahami tiga sifat berikut:
 
+| Hukum          |     Koding R     | 
+|:--------------:|:----------------:|
+| Asosiatif      |    a+b = b+a     | 
+| Komutatif      | (a+b)+c = a+(b+c)|
+| Distributif    | a(b+c) = ab+ac   |    
 
 
 
