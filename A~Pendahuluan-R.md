@@ -45,17 +45,17 @@ Ada beberapa tipe data dalam R yang sering terjadi dalam perhitungan R. Meskipun
 Nilai desimal disebut angka dalam R. Ini adalah tipe data komputasi secara default. Jika kita menetapkan nilai desimal ke variabel x sebagai berikut, x akan bertipe numerik.
 
 ```
-x = 12.5             # definisikan nilai x 
-x                    # print nilai dari x , bisa juga dengan menggunakan "print(x)"
-class(x)             # check jenis kelas x
+x = 12.5               # definisikan nilai x 
+x                      # print nilai dari x , bisa juga dengan menggunakan "print(x)"
+class(x)               # check jenis kelas x
 ```
 Selain itu, bahkan jika kita menetapkan bilangan bulat ke variabel y, itu masih disimpan sebagai nilai numerik.
 
 ```
-y = 5                # definisikan nilai y 
-y                    # print nilai dari y 
-class(y)             # check jenis kelas y
-is.integer(y)        # apakah y integer (bilangan bulat)?
+y = 5                  # definisikan nilai y 
+y                      # print nilai dari y 
+class(y)               # check jenis kelas y
+is.integer(y)          # apakah y integer (bilangan bulat)?
 ```
 Fakta bahwa y bukan bilangan bulat dapat dikonfirmasi dengan fungsi "is.integer". Kita akan membahas cara membuat bilangan bulat di bagian berikutnya tentang jenis [bilangan bulat]().
 
@@ -64,23 +64,76 @@ Fakta bahwa y bukan bilangan bulat dapat dikonfirmasi dengan fungsi "is.integer"
 Untuk membuat variabel integer di R, kami memanggil fungsi integer. Kita dapat yakin bahwa y memang bilangan bulat dengan menerapkan fungsi is.integer.
 
 ```
-y = as.integer(3)    # definisikan nilai y sebagai integer
-y                    # print nilai dari y 
-class(y)             # check jenis kelas y
-is.integer(y)        # apakah y bilangan integer?
-y = 3L               # kita juga dapat mendeklarasikan integer dengan menambahkan akhiran L.
-is.integer(y)        # apakah y bilangan integer? 
-as.integer(3.14)     # memaksa nilai numerik menjadi integer
-as.integer("5.27")   # memaksa string desimal menjadi integer
-as.integer("Joe")    # memaksa string non-desimal 
+y = as.integer(3)      # definisikan nilai y sebagai integer
+y                      # print nilai dari y 
+class(y)               # check jenis kelas y
+is.integer(y)          # apakah y bilangan integer?
+y = 3L                 # kita juga dapat mendeklarasikan integer dengan menambahkan akhiran L
+is.integer(y)          # apakah y bilangan integer? 
+as.integer(3.14)       # memaksa nilai numerik menjadi integer
+as.integer("5.27")     # memaksa string desimal menjadi integer
+as.integer("Joe")      # memaksa string non-desimal 
 ```
 
 Seringkali, berguna untuk melakukan aritmatika pada nilai-nilai logis. Sama seperti bahasa C, TRUE memiliki nilai 1, sedangkan FALSE memiliki nilai 0.
 
 ```
-as.integer(TRUE)      # nilai numerik dari TRUE
-as.integer(FALSE)     # nilai numerik dari FALSE 
+as.integer(TRUE)        # nilai numerik dari TRUE
+as.integer(FALSE)       # nilai numerik dari FALSE 
 ```
+
+## Kompleks (complex)
+
+Nilai kompleks dalam R didefinisikan melalui nilai imajiner murni i.
+
+```
+z = 1 + 2i              # membuat bilangan kompleks
+z                       # print nilai dari z 
+class(z)                # check jenis kelas z 
+sqrt(−1)                # Ini memberikan kesalahan karena −1 bukan nilai kompleks
+sqrt(−1+0i)             # akar kuadrat dari −1 + 0i
+sqrt(as.complex(−1))    # memaksa menjadi nilai komplex
+```
+
+## Logis (logical)
+
+Nilai logis sering digunakan untuk melihat perbandingan antar variabel.
+
+```
+x = 1; y = 2            # nilai sampel
+z = x > y               # is x larger than y? 
+z                       # print the logical value 
+class(z)                # print the class name of z 
+
+# Operasi logis standar adalah "&" (and), "|" (or), and "!" (negation).
+
+u = TRUE; v = FALSE 
+u & v                   # u AND v 
+u | v                   # u OR v 
+!u                      # negasi dari u 
+```
+
+## Karakter (character)
+
+Objek karakter digunakan untuk merepresentasikan nilai string dalam R. Kita dapat mengonversi objek menjadi nilai karakter dengan fungsi as.character ():
+
+```
+x = as.character(3.14)  # definisikan bilangan bilat menjadi string
+x                       # cetak string karakter
+class(x)                # check jenis kelas x
+fname = "Joe";         
+lname = "Smith" 
+paste(fname, lname)     # Dua nilai karakter dapat digabungkan dengan fungsi tempel
+```
+Namun, seringkali lebih mudah untuk membuat string yang dapat dibaca dengan fungsi sprintf, yang memiliki sintaks bahasa C.
+
+```
+sprintf("%s has %d dollars", "Sam", 100)         # penerapan fungsi sprintf
+sub("little", "big", "Mary has a little lamb.")  # penerapan fungsi sub 
+help("sub")                                      # melihat bantuan dokumentasi
+```
+
+
 
 
 [**Home**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki) **<<~>>** [**Data Kualitatif**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/B~Data-Kualitatif)
