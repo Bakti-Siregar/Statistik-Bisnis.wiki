@@ -1,7 +1,7 @@
 test
 
 
-[**Koding**](https://github.com/Bakti-Siregar/Statistik-Bisnis) **<<~>>** [**Pendahuluan R**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/A~Pendahuluan-R)
+[**Analisis Variansi**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/K~Analisis-Variansi) **<<~>>** [**Regresi Linier Sederhana**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/M~Regresi-Linier-Sederhana)
 
 # Penulis:
 Bakti Siregar, M.Sc <br>
