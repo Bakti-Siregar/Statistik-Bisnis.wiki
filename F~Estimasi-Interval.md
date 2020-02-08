@@ -1,7 +1,7 @@
 test
 
 
-[**Koding**](https://github.com/Bakti-Siregar/Statistik-Bisnis) **<<~>>** [**Pendahuluan R**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/A~Pendahuluan-R)
+[**Distribusi Probabilitas**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/E~Distribusi-Probabilitas) **<<~>>** [**Pengujian Hipotesis**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/G~Pengujian-Hipotesis)
 
 # Penulis:
 Bakti Siregar, M.Sc <br>
