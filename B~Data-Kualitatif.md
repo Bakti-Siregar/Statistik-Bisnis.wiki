@@ -2,7 +2,7 @@ test
 
 
 
-[**Koding**](https://github.com/Bakti-Siregar/Statistik-Bisnis) **<<~>>** [**Pendahuluan R**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/A~Pendahuluan-R)
+[**Pendahuluan R**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/A~Pendahuluan-R) **<<~>>** [**Data Kuantitatif**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/C~Data-Kuantitatif)
 
 # Penulis:
 Bakti Siregar, M.Sc <br>
