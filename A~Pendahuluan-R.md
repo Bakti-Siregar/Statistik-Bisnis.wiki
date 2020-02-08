@@ -42,14 +42,14 @@ Ada beberapa tipe data dalam R yang sering terjadi dalam perhitungan R. Meskipun
 
 ## Numerik
 
-Nilai desimal disebut angka dalam R. Ini adalah tipe data komputasi secara default. Jika kita menetapkan nilai desimal ke variabel $x$ sebagai berikut, $x$ akan bertipe numerik.
+Nilai desimal disebut angka dalam R. Ini adalah tipe data komputasi secara default. Jika kita menetapkan nilai desimal ke variabel $\x$ sebagai berikut, $\x$ akan bertipe numerik.
 
 ```
 x = 10.5           # assign a decimal value 
 x                  # print the value of x 
 class(x)           # print the class name of x 
 ```
-Selain itu, bahkan jika kita menetapkan bilangan bulat ke variabel $y,$ itu masih disimpan sebagai nilai numerik.
+Selain itu, bahkan jika kita menetapkan bilangan bulat ke variabel $\y,$ itu masih disimpan sebagai nilai numerik.
 
 
 
