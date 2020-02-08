@@ -17,6 +17,8 @@ Wiki ini saya tuliskan untuk memudahkan Mahasiswa dan Mahasiswi [Matana Universi
 * [Regresi logistik]()
 
 
+[Koding](https://github.com/Bakti-Siregar/Statistik-Bisnis) <<<~~~>>> [Pendahuluan R]()
+
 # Penulis:
 Bakti Siregar, M.Sc <br>
 Email : siregarbakti@gmail.com / siregar.bakti@matanauniversity.ac.id <br>
