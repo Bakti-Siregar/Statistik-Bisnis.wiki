@@ -13,5 +13,5 @@ Wiki ini saya tuliskan untuk memudahkan Mahasiswa dan Mahasiswi [Matana Universi
 * [Analisis Variansi]()
 * [Metode Non-parametrik]()
 * [Regresi Linier Sederhana]()
-* [Regresi Linier Berganda)()
+* [Regresi Linier Berganda]()
 * [Regresi logistik]()
