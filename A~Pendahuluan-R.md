@@ -19,7 +19,7 @@ Beberapa operasi aljabar dasar didalam **R**,
 |----------------|:-----------:|--------:| --------:|
 | Penjumlahan (+)|     +       |   3+2   |    5     |
 | Pengurangan (-)|     -       |   3-2   |    1     |
-| Perkalian ($x$)|     *       |   3*2   |    6     |
+| Perkalian (x)  |     *       |   3*2   |    6     |
 | Pembagian  (:) |     /       |   3/2   |    1.5   |
 
 
