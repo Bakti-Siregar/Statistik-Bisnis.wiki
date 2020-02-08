@@ -40,23 +40,47 @@ Operasi hitung bentuk aljabar dapat berupa perkalian satu suku dengan dua suku, 
 
 Ada beberapa tipe data dalam R yang sering terjadi dalam perhitungan R. Meskipun tampaknya sepele, tipe data terkadang dapat membuat kita kesulitan dalam mengolah data. Oleh karena itu, kita akan mencoba memahaminya lebih baik dengan eksperimen langsung dengan kode R.
 
-## Numerik
+## Numerik (numeric)
 
 Nilai desimal disebut angka dalam R. Ini adalah tipe data komputasi secara default. Jika kita menetapkan nilai desimal ke variabel x sebagai berikut, x akan bertipe numerik.
 
 ```
-x = 10.5           # definisikan nilai x 
-x                  # print nilai dari x , bisa juga dengan menggunakan "print(x)"
-class(x)           # check jenis kelas x
+x = 12.5             # definisikan nilai x 
+x                    # print nilai dari x , bisa juga dengan menggunakan "print(x)"
+class(x)             # check jenis kelas x
 ```
 Selain itu, bahkan jika kita menetapkan bilangan bulat ke variabel y, itu masih disimpan sebagai nilai numerik.
 
 ```
-k = 1              # definisikan nilai y 
-k                  # print nilai dari y 
-class(k)           # check jenis kelas y
+y = 5                # definisikan nilai y 
+y                    # print nilai dari y 
+class(y)             # check jenis kelas y
+is.integer(y)        # apakah y integer (bilangan bulat)?
+```
+Fakta bahwa y bukan bilangan bulat dapat dikonfirmasi dengan fungsi "is.integer". Kita akan membahas cara membuat bilangan bulat di bagian berikutnya tentang jenis [bilangan bulat]().
+
+## Bilangan bulat (integer)
+
+Untuk membuat variabel integer di R, kami memanggil fungsi integer. Kita dapat yakin bahwa y memang bilangan bulat dengan menerapkan fungsi is.integer.
+
+```
+y = as.integer(3)    # definisikan nilai y sebagai integer
+y                    # print nilai dari y 
+class(y)             # check jenis kelas y
+is.integer(y)        # apakah y bilangan integer?
+y = 3L               # kita juga dapat mendeklarasikan integer dengan menambahkan akhiran L.
+is.integer(y)        # apakah y bilangan integer? 
+as.integer(3.14)     # memaksa nilai numerik menjadi integer
+as.integer("5.27")   # memaksa string desimal menjadi integer
+as.integer("Joe")    # memaksa string non-desimal 
 ```
 
+Seringkali, berguna untuk melakukan aritmatika pada nilai-nilai logis. Sama seperti bahasa C, TRUE memiliki nilai 1, sedangkan FALSE memiliki nilai 0.
+
+```
+as.integer(TRUE)      # nilai numerik dari TRUE
+as.integer(FALSE)     # nilai numerik dari FALSE 
+```
 
 
 [**Home**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki) **<<~>>** [**Data Kualitatif**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/B~Data-Kualitatif)
