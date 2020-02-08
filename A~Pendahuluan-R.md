@@ -1,10 +1,13 @@
 Pada bab ini kita akan mencoba memahami konsep dasar penggunaan R. Materi yang akan dibahas adalah sebagai Berikut: 
 
+* [Operasi Aljabar]()
 * [Tipe Data]()
 * [Vektor]()
 * [Matriks]()
 * [List (Vector yang berisi Data)]()
 * [Data Frame (Kumpulan List atau Dataset)]()
+
+# Operasi Aljabar
 
 
 
