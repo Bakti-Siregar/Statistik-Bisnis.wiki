@@ -1,0 +1,17 @@
+Wiki ini saya tuliskan untuk memudahkan Mahasiswa/i [Matana University](https://matanauniversity.ac.id/) untuk mengakses materi kuliah yang akan dibahas di Statistika Bisnis. Proses pembelajaran sebagian besar akan menggunakan bantuan software R, beberapa diantaranya menggunakan MS.Excel, dan didukung dengan praktikum SPSS. Secara garis besar materi yang akan dibehas adalah sebagai Berikut
+
+* [Pendahuluan R]()
+* [Data Kualitatif]()
+* [Data Kuantitatif]()
+* [Proses Numerik]()
+* [Distribusi Probabilitas]()
+* [Estimasi Interval]()
+* [Pengujian Hipotesis]()
+* [Kesalahan Tipe II]()
+* [Inferensi Tentang Dua Populasi]()
+* [Goodness of Fit]()
+* [Analisis Variansi]()
+* [Metode Non-parametrik]()
+* [Regresi Linier Sederhana]()
+* [Regresi Linier Berganda)()
+* [Regresi logistik]()
