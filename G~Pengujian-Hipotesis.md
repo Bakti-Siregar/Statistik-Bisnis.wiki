@@ -3,7 +3,7 @@ Welcome to the Statistik-Bisnis wiki!
 
 
 
-[**Koding**](https://github.com/Bakti-Siregar/Statistik-Bisnis) **<<~>>** [**Pendahuluan R**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/A~Pendahuluan-R)
+[**Estimasi Interval**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/F~Estimasi-Interval) **<<~>>** [**Kesalahan Tipe II**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/H~Kesalahan-Tipe-II)
 
 # Penulis:
 Bakti Siregar, M.Sc <br>
