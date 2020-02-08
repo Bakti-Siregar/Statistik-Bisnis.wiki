@@ -2,7 +2,7 @@ test
 
 
 
-[**Koding**](https://github.com/Bakti-Siregar/Statistik-Bisnis) **<<~>>** [**Pendahuluan R**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/A~Pendahuluan-R)
+[**Proses Numerik**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/D~Proses-Numerik) **<<~>>** [**Estimasi Interval**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/F~Estimasi-Interval)
 
 # Penulis:
 Bakti Siregar, M.Sc <br>
