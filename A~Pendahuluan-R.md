@@ -36,9 +36,20 @@ Operasi hitung bentuk aljabar dapat berupa perkalian satu suku dengan dua suku, 
 | Komutatif      | (a+b)+c = a+(b+c)|
 | Distributif    | a(b+c) = ab+ac   |    
 
+# Tipe Data
 
+Ada beberapa tipe data dalam R yang sering terjadi dalam perhitungan R. Meskipun tampaknya sepele, tipe data terkadang dapat membuat kita kesulitan dalam mengolah data. Oleh karena itu, kita akan mencoba memahaminya lebih baik dengan eksperimen langsung dengan kode R.
 
+## Numerik
 
+Nilai desimal disebut angka dalam R. Ini adalah tipe data komputasi secara default. Jika kita menetapkan nilai desimal ke variabel $x$ sebagai berikut, $x$ akan bertipe numerik.
+
+```
+x = 10.5           # assign a decimal value 
+x                  # print the value of x 
+class(x)           # print the class name of x 
+```
+Selain itu, bahkan jika kita menetapkan bilangan bulat ke variabel $y,$ itu masih disimpan sebagai nilai numerik.
 
 
 
