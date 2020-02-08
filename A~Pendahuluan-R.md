@@ -1,6 +1,7 @@
 Pada bab ini kita akan mencoba memahami konsep dasar penggunaan R. Materi yang akan dibahas adalah sebagai Berikut: 
 
-* [Operasi Aljabar]()
+* [Operasi Aljabar](https://www.advernesia.com/blog/matematika/operasi-hitung/)
+* [Hukum asosiatif, komutatif dan distributif](https://idschool.net/smp/operasi-hitung-bentuk-aljabar/)
 * [Tipe Data]()
 * [Vektor]()
 * [Matriks]()
@@ -15,12 +16,22 @@ Setelah anda membuka R di PC anda, ada konsol yang menunggu input dengan simbol 
 
 Beberapa operasi aljabar dasar didalam **R**,
 
-| Operasi Aljabar|  Koding R   |  Contoh |  Hasil   |
-|----------------|:-----------:|--------:| --------:|
-| Penjumlahan (+)|     +       |   3+2   |    5     |
-| Pengurangan (-)|     -       |   3-2   |    1     |
-| Perkalian ($\times$)  |     *       |   3*2   |    6     |
-| Pembagian  (:) |     /       |   3/2   |    1.5   |
+| Operasi Aljabar|  Koding R   |      Contoh      |  Hasil   |
+|:--------------:|:-----------:|:----------------:| :-------:|
+| Penjumlahan (+)|     +       |        3+2       |    5     |
+| Pengurangan (-)|     -       |        3-2       |    1     |
+| Perkalian (x)  |     *       |        3*2       |    6     |
+| Pembagian  (:) |     /       |        3/2       |    1.5   |
+| Tanda Kurung ()|    ()       | (7 + 8) × (4 - 2)|   15 × 2 |
+
+
+
+
+
+
+
+
+
 
 
 
