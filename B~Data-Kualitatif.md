@@ -29,20 +29,42 @@ Distribusi frekuensi variabel data adalah ringkasan dari kemunculan data dalam k
 
 **Contoh 1**
 
-Dalam kumpulan data [survey bisnis](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/dataset/Survey-Bisnis.csv), distribusi frekuensi variabel **Kota** adalah ringkasan banyaknya bisnis yang dilakukan survey pada setiap kota.
+Dalam kumpulan data [survey bisnis](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/dataset/Survey-Bisnis.csv), distribusi frekuensi variabel **Kota** adalah ringkasan banyaknya frekuensi survey pada setiap kota.
 
 ```yaml
 data = read.csv("Survey-Bisnis.csv")  # baca file csv lokal (PC kamu)
 kota = data$Kota                      # filter data kota saja
-frek-kota = table(kota)               # gunakan "table" untuk menghitung frekuensi
-frek-kota                             # melihat hasil
-frek-kota = cbind(frek-kota)          # digunakan untuk mengurutkan data berdasarkan kolom
-table(data$Kota, data$Jenis.Bisnis)   # membuat table berdasarakan Kota data Jenis Bisnis
+frek_kota = table(kota)               # gunakan "table" untuk menghitung frekuensi survey
+frek_kota                             # melihat hasil
+frek_kota = cbind(frek_kota)          # digunakan untuk mengurutkan data berdasarkan kolom
+table(data$Kota, data$Jenis.Bisnis)   # membuat table berdasarakan Kota dan Jenis Bisnis nya
 ```
 
 **Latihan:**
-1. Hitunglah frekuensi jenis bisnis pada data [survey bisnis](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/dataset/Survey-Bisnis.csv).
+1. Hitunglah frekuensi jenis bisnis yang dilakukan di setiap kota pada data [survey bisnis](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/dataset/Survey-Bisnis.csv).
 2. Temukan jenis bisnis yang paling banyak dan ada dikota mana?
+
+# 2. Distribusi Frekuensi Relatif dari Data Kualitatif
+
+Distribusi frekuensi relatif dari variabel data adalah ringkasan proporsi frekuensi dalam koleksi kategori yang tidak tumpang tindih. Hubungan frekuensi dan frekuensi relatif adalah: 
+
+```yaml
+Frekuensi_relatif = Frekuensi / Banyak Sampel 
+```
+**Contoh 2**
+
+Bagaimana cara menghitung frekuensi relatif dari setiap kota yang dilakukan survey? 
+
+```yaml
+data = read.csv("Survey-Bisnis.csv")  # baca file csv lokal (PC kamu)
+kota = data$Kota                      # filter data kota saja
+frek_kota = table(kota)               # gunakan "table" untuk menghitung frekuensi
+frekuensi_relatif = frek_kota / nrow(kota)
+```
+
+**Latihan:**
+1. Temukan frekuensi relatif untuk setiap jenis bisnis!
+2. Temukan frekuensi relatif untuk setiap jenis bisnis per-kotanya!
 
 
 [**Pendahuluan R**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/A~Pendahuluan-R) **<<~>>** [**Data Kuantitatif**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/C~Data-Kuantitatif)
