@@ -192,7 +192,7 @@ rbind(A, A)                                      # kombinasikan matriks berdasar
 c(A)                                             # mendekonstruksi matriks dengan menerapkan fungsi c
 ```
 
-# 5. List (Vector yang berisi Data)
+# 5. List (Vector Data)
 
 List adalah vektor generik yang berisi objek lain. Misalnya, variabel x berikut adalah daftar yang berisi salinan tiga vektor a, b, dan c.
 
@@ -206,7 +206,7 @@ x[[2]][1] = "zz"                                 # kita dapat mengubah kontennya
 b                                                # check elemen pada b tidak berubah
 ```
 
-# 6. Data Frame (Kumpulan List atau Dataset)
+# 6. Data Frame (Dataset)
 
 Data Frame digunakan untuk menyimpan tabel data. Ini adalah daftar vektor dengan panjang yang sama. Sebagai contoh, variabel df berikut adalah bingkai data yang berisi tiga vektor a, b, c.
 
