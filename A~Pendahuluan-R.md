@@ -1,4 +1,4 @@
-Pada bab ini kita akan mencoba memahami konsep dasar penggunaan R. Materi yang akan dibahas adalah sebagai Berikut: 
+Pada bab ini kita akan mencoba memahami konsep dasar penggunaan R. Materi yang akan dibahas adalah sebagai berikut: 
 
 ![Pendahuluan R](https://raw.githubusercontent.com/Bakti-Siregar/Statistik-Bisnis/master/Images/Pendahuluan-R.svg)
 
