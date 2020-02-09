@@ -3,14 +3,14 @@ Data kualitatif adalah data naratif atau deskriptif yang menjelaskan tentang kua
 ```yaml
 getwd()                                   # periksa direktori project anda saat ini
 setwd("C:/Users/")                        # setting direktori penyimpanan data yang akan diolah
-``
+```
 Untuk setting direktori penyimpanan data dapat juga dilakukan manual (Setelah buka Rstudio, klik Session, Klik Set Working Directory, Klik Choose Directory, dan kemudian arahkan ke folder dataset yang akan diolah. Perhatikan gambar berikut:
 
 ![Setting Direktori](https://raw.githubusercontent.com/Bakti-Siregar/Statistik-Bisnis/master/Images/Setwd.svg)
 
 Setelah pengaturan direktori penyimpanan, kemudian anda dapat terkoneksi dengan data 
 
-```
+```yaml
 data <- read.csv("Survey-Bisnis.csv")     # baca data dari file csv
 head(data)                                # print data data teratas
 names(data)                               # memeriksa nama variabel observasi
