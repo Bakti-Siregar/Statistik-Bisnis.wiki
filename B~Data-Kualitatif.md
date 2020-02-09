@@ -1,8 +1,8 @@
 Data kualitatif adalah data naratif atau deskriptif yang menjelaskan tentang kualitas suatu fenomena. Kualitas suatu fenomena tersebut biasanya tidak mudah atau tidak bisa diukur secara numerik. Sebagaimana sudah disinggung di awal, data kualitatif digunakan untuk riset kualitatif dimana objek yang diteliti tidak bisa diukur dengan mudah. Langkah-langkah yang harus dilakukan dengan menggunakan R:
 
 ```yaml
-getwd()                               # periksa direktori project anda saat ini
-setwd("C:/Users/")                    # setting direktori penyimpanan data
+getwd()                                # periksa direktori project anda saat ini
+setwd("C:/Users/")                     # setting direktori penyimpanan data
 ```
 Untuk setting direktori penyimpanan data dapat juga dilakukan manual (Setelah buka Rstudio, klik Session, Klik Set Working Directory, Klik Choose Directory, dan kemudian arahkan ke folder dataset yang akan diolah. Perhatikan gambar berikut:
 
@@ -11,11 +11,11 @@ Untuk setting direktori penyimpanan data dapat juga dilakukan manual (Setelah bu
 Setelah pengaturan direktori penyimpanan, kemudian anda dapat terkoneksi dengan data 
 
 ```yaml
-data = read.csv("Survey-Bisnis.csv")  # baca file csv lokal (PC kamu)
-head(data)                            # print data data teratas
-names(data)                           # memeriksa nama variabel observasi
-dim(data)                             # memeriksa dimensi data
-str(data)                             # memerikasa struktur data
+data = read.csv("Survey-Bisnis.csv")   # baca file csv lokal (PC kamu)
+head(data)                             # print data data teratas
+names(data)                            # memeriksa nama variabel observasi
+dim(data)                              # memeriksa dimensi data
+str(data)                              # memerikasa struktur data
 ```
 **Catatan**, baca file csv online: 
 
@@ -32,12 +32,12 @@ Distribusi frekuensi variabel data adalah ringkasan dari kemunculan data dalam k
 Dalam kumpulan data [survey bisnis](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/dataset/Survey-Bisnis.csv), distribusi frekuensi variabel **Kota** adalah ringkasan banyaknya frekuensi survey pada setiap kota.
 
 ```yaml
-data = read.csv("Survey-Bisnis.csv")  # baca file csv lokal (PC kamu)
-kota = data$Kota                      # filter data kota saja
-frek_kota = table(kota)               # gunakan "table" untuk menghitung frekuensi survey
-frek_kota                             # melihat hasil
-frek_kota = cbind(frek_kota)          # digunakan untuk mengurutkan data berdasarkan kolom
-table(data$Kota, data$Jenis.Bisnis)   # membuat table berdasarakan Kota dan Jenis Bisnis nya
+data = read.csv("Survey-Bisnis.csv")   # baca file csv lokal (PC kamu)
+kota = data$Kota                       # filter data kota saja
+frek_kota = table(kota)                # gunakan "table" untuk menghitung frekuensi survey
+frek_kota                              # melihat hasil
+frek_kota = cbind(frek_kota)           # digunakan untuk mengurutkan data berdasarkan kolom
+table(data$Kota, data$Jenis.Bisnis)    # membuat table berdasarakan Kota dan Jenis Bisnis nya
 ```
 
 **Latihan:**
@@ -56,16 +56,51 @@ Frekuensi_relatif = Frekuensi / Banyak Sampel
 Bagaimana cara menghitung frekuensi relatif dari setiap kota yang dilakukan survey? 
 
 ```yaml
-data = read.csv("Survey-Bisnis.csv")  # baca file csv lokal (PC kamu)
-kota = data$Kota                      # filter data kota saja
-frek_kota = table(kota)               # gunakan "table" untuk menghitung frekuensi
-frekuensi_relatif = frek_kota / nrow(kota)
+data = read.csv("Survey-Bisnis.csv")   # baca file csv lokal (PC kamu)
+kota = data$Kota                       # filter data kota saja
+frek_kota = table(kota)                # gunakan "table" untuk menghitung frekuensi
+frekuensi_relatif=frek_kota/nrow(data) # menghitung frekuensi relatif
+frekuensi_relatif                      # print hasil
 ```
 
 **Latihan:**
 1. Temukan frekuensi relatif untuk setiap jenis bisnis!
 2. Temukan frekuensi relatif untuk setiap jenis bisnis per-kotanya!
 
+# 3. Grafik batang
+
+Grafik batang dari sampel data kualitatif terdiri dari batang paralel vertikal yang menunjukkan distribusi frekuensi secara grafis.
+
+**Contoh 3** 
+
+Buatlah grafik batang yang memperlihatkan frekuensi survey pada setiap kota!
+
+```yaml
+data = read.csv("Survey-Bisnis.csv")   # baca file csv lokal (PC kamu)
+kota = data$Kota                       # filter data kota saja
+frek_kota = table(kota)                # gunakan "table" untuk menghitung frekuensi
+barplot(frek_kota)                     # terapkan fungsi "barplot"
+barplot(frek_kota,col=1:6)             # terapkan fungsi "barplot"
+?barplot                               # untuk informasi lebih lanjut
+```
+
+**Latihan:**
+Buatlah grafik batang yang memperlihatkan frekuensi survey pada setiap kota dan perlihatkan nilainya!
+
+# 4. Pie chart
+Diagram lingkaran dari sampel data kualitatif terdiri dari irisan pizza yang menunjukkan distribusi frekuensi secara grafis. 
+
+**Contoh 4**
+
+Bagaimana mevisualisasikan persentasi frekuensi relatif dari setiap kota yang dilakukan survey dengan Pie chart? 
+
+```yaml
+data = read.csv("Survey-Bisnis.csv")   # baca file csv lokal (PC kamu)
+kota = data$Kota                       # filter data kota saja
+frek_kota = table(kota)                # gunakan "table" untuk menghitung frekuensi
+frekuensi_relatif=frek_kota/nrow(data) # menghitung frekuensi relatif
+pie(frekuensi_relatif)                 # terapkan fungsi "pie" 
+```
 
 [**Pendahuluan R**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/A~Pendahuluan-R) **<<~>>** [**Data Kuantitatif**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/C~Data-Kuantitatif)
 
