@@ -16,7 +16,7 @@ Operasi hitung bilangan pada dasarnya dibedakan menjadi 4 jenis operasi hitung d
 | Pengurangan    |     -       |        3-2           |    1     |
 | Perkalian      |     *       |        3*2           |    6     |
 | Pembagian      |     /       |        3/2           |    1.5   |
-| Tanda Kurung   |    ()       |  (7 + 8) × (4 - 2)   |   15 × 2 |
+| Tanda Kurung   |    ()       |      (7+8)×(4-2)      |   15×2  |
 | Perpangkatan   |     ^       |          3^2         |   3x3    |
 | Operasi Akar   |   sqrt()    |sqrt(9) atau (9)^(1/2)|     3    |  
 
