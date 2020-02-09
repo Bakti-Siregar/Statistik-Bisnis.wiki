@@ -33,11 +33,11 @@ Operasi hitung bentuk aljabar dapat berupa perkalian satu suku dengan dua suku, 
 | Komutatif      | (a+b)+c = a+(b+c)|
 | Distributif    | a(b+c) = ab+ac   |    
 
-# Tipe Data
+# 2. Tipe Data
 
 Ada beberapa tipe data dalam R yang sering terjadi dalam perhitungan R. Meskipun tampaknya sepele, tipe data terkadang dapat membuat kita kesulitan dalam mengolah data. Oleh karena itu, kita akan mencoba memahaminya lebih baik dengan eksperimen langsung dengan kode R.
 
-## Numerik (numeric)
+## 2.1 Numerik (numeric)
 
 Nilai desimal disebut angka dalam R. Ini adalah tipe data komputasi secara default. Jika kita menetapkan nilai desimal ke variabel x sebagai berikut, x akan bertipe numerik.
 
@@ -56,7 +56,7 @@ is.integer(y)          # apakah y integer (bilangan bulat)?
 ```
 Fakta bahwa y bukan bilangan bulat dapat dikonfirmasi dengan fungsi "is.integer". Kita akan membahas cara membuat bilangan bulat di bagian berikutnya tentang jenis [bilangan bulat]().
 
-## Bilangan bulat (integer)
+## 2.2 Bilangan bulat (integer)
 
 Untuk membuat variabel integer di R, kami memanggil fungsi integer. Kita dapat yakin bahwa y memang bilangan bulat dengan menerapkan fungsi is.integer.
 
@@ -79,7 +79,7 @@ as.integer(TRUE)        # nilai numerik dari TRUE
 as.integer(FALSE)       # nilai numerik dari FALSE 
 ```
 
-## Kompleks (complex)
+## 2.3 Kompleks (complex)
 
 Nilai kompleks dalam R didefinisikan melalui nilai imajiner murni i.
 
@@ -92,7 +92,7 @@ sqrt(−1+0i)             # akar kuadrat dari −1 + 0i
 sqrt(as.complex(−1))    # memaksa menjadi nilai komplex
 ```
 
-## Logis (logical)
+## 2.4 Logis (logical)
 
 Nilai logis sering digunakan untuk melihat perbandingan antar variabel.
 
@@ -110,7 +110,7 @@ u | v                   # u OR v
 !u                      # negasi dari u 
 ```
 
-## Karakter (character)
+## 2.5 Karakter (character)
 
 Objek karakter digunakan untuk merepresentasikan nilai string dalam R. Kita dapat mengonversi objek menjadi nilai karakter dengan fungsi as.character ():
 
@@ -130,6 +130,40 @@ sub("little", "big", "Mary has a little lamb.")  # penerapan fungsi sub
 help("sub")                                      # melihat bantuan dokumentasi
 ```
 
+# 3. Vektor (vector)
+
+Vektor adalah urutan elemen data dengan tipe dasar yang sama. Anggota dalam vektor secara resmi disebut komponen. Namun demikian, kita hanya akan menyebut vector sebagai anggota dalam tulisan ini.
+
+```
+x= c(2,3,5)                                      # vektor yang berisi tiga nilai numerik 2, 3 dan 5.
+y= c(TRUE,FALSE,TRUE,FALSE,FALSE)                # vektor yang berisi nilai-nilai logis
+z= c ("aa", "bb", "cc", "dd", "ee")              # vektor dapat berisi string karakter.
+length(z)                                        # untuk menghitung berapa banyak data
+kombinasi = c(x,y)                               # kombinasi vector (mengabungkan)
+```
+
+## 3.1 Aritmatika Vektor 
+
+Operasi aritmatika vektor dilakukan anggota-demi-anggota, mis., Sesuai arah anggota. Sebagai contoh, misalkan kita memiliki dua vektor a dan b.
+
+```
+a = c(1, 3, 5, 7)                                # definisikan vektor a
+b = c(1, 2, 4, 8)                                # definisikan vektor b
+5 * a                                            # perkalian skalar vektor
+a + b                                            # penjumlahan 
+a - b                                            # pengurangan 
+a * b                                            # perkalian   
+a / b                                            # pembagian     
+```
+## 3.2 Daur Ulang vector
+
+Jika dua vektor memiliki panjang yang tidak sama, yang lebih pendek akan didaur ulang agar sesuai dengan vektor yang lebih panjang. Misalnya, vektor berikut u dan v memiliki panjang yang berbeda, dan **jumlah, kurang, kali, bagi dan perpangkatannya** akan dihitung dengan nilai daur ulang dari vektor pendek u.
+
+```
+u = c(10, 20, 30)                                # definisikan vektor u
+v = c(1, 2, 3, 4, 5, 6, 7, 8, 9)                 # definisikan vektor v
+u + v                                            # penjumalah u dan v akan didaur ulang
+```
 
 
 
