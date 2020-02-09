@@ -1,8 +1,8 @@
 Data kualitatif adalah data naratif atau deskriptif yang menjelaskan tentang kualitas suatu fenomena. Kualitas suatu fenomena tersebut biasanya tidak mudah atau tidak bisa diukur secara numerik. Sebagaimana sudah disinggung di awal, data kualitatif digunakan untuk riset kualitatif dimana objek yang diteliti tidak bisa diukur dengan mudah. Langkah-langkah yang harus dilakukan dengan menggunakan R:
 
 ```yaml
-getwd()                                   # periksa direktori project anda saat ini
-setwd("C:/Users/")                        # setting direktori penyimpanan data yang akan diolah
+getwd()                                # periksa direktori project anda saat ini
+setwd("C:/Users/")                     # setting direktori penyimpanan data yang akan diolah
 ```
 Untuk setting direktori penyimpanan data dapat juga dilakukan manual (Setelah buka Rstudio, klik Session, Klik Set Working Directory, Klik Choose Directory, dan kemudian arahkan ke folder dataset yang akan diolah. Perhatikan gambar berikut:
 
@@ -11,10 +11,10 @@ Untuk setting direktori penyimpanan data dapat juga dilakukan manual (Setelah bu
 Setelah pengaturan direktori penyimpanan, kemudian anda dapat terkoneksi dengan data 
 
 ```yaml
-data <- read.csv("Survey-Bisnis.csv")     # baca data dari file csv
-head(data)                                # print data data teratas
-names(data)                               # memeriksa nama variabel observasi
-dim(data)                                 # memerikas dimensi data
+data <- read.csv("Survey-Bisnis.csv")  # baca data dari file csv
+head(data)                             # print data data teratas
+names(data)                            # memeriksa nama variabel observasi
+dim(data)                              # memerikas dimensi data
 ```
 
 
