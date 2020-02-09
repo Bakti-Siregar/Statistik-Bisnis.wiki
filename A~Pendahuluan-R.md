@@ -155,7 +155,7 @@ a - b                                            # pengurangan
 a * b                                            # perkalian   
 a / b                                            # pembagian     
 ```
-## 3.2 Daur Ulang vector
+## 3.2 Daur Ulang Vector
 
 Jika dua vektor memiliki panjang yang tidak sama, yang lebih pendek akan didaur ulang agar sesuai dengan vektor yang lebih panjang. Misalnya, vektor berikut u dan v memiliki panjang yang berbeda, dan **jumlah, kurang, kali, bagi dan perpangkatannya** akan dihitung dengan nilai daur ulang dari vektor pendek u.
 
