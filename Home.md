@@ -1,4 +1,4 @@
-**Wiki** ini saya tuliskan untuk memudahkan mahasiswa-i [Matana University](https://matanauniversity.ac.id/) untuk mengakses materi kuliah yang akan dibahas di Statistika Bisnis. Proses pembelajaran sebagian besar akan menggunakan bantuan software **R**, beberapa diantaranya menggunakan **MS.Excel**, dan didukung dengan praktikum **SPSS**. Secara garis besar materi yang akan dibehas adalah sebagai berikut:
+**Wiki** ini saya tuliskan untuk memudahkan mahasiswa-i [Matana University](https://matanauniversity.ac.id/) untuk mengakses materi kuliah yang akan dibahas di Statistika Bisnis. Proses pembelajaran sebagian besar akan menggunakan bantuan software **R**, beberapa diantaranya menggunakan **MS.Excel**, dan didukung dengan praktikum **SPSS**. Secara garis besar materi yang akan dibahas adalah sebagai berikut:
 
 * [Pendahuluan R](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/A~Pendahuluan-R)
 * [Data Kualitatif](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/B~Data-Kualitatif)
