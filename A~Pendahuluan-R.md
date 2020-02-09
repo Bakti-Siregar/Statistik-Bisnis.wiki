@@ -17,7 +17,7 @@ Operasi hitung bilangan pada dasarnya dibedakan menjadi 4 jenis operasi hitung d
 | Perkalian      |     *       |        3*2           |    6     |
 | Pembagian      |     /       |        3/2           |    1.5   |
 | Tanda Kurung   |    ()       |  (7 + 8) × (4 - 2)   |   15 × 2 |
-| Perpangkatan   |     ^       |          3^2         |   3x3x3  |
+| Perpangkatan   |     ^       |          3^2         |   3x3    |
 | Operasi Akar   |   sqrt()    |sqrt(9) atau (9)^(1/2)|     3    |  
 
 Operasi hitung bentuk aljabar dapat berupa perkalian satu suku dengan dua suku, perkalian dua suku dengan dua suku dua, pembagian bentuk aljabar, dan perpangkatan bentuk aljabar. Sebelum memahami lebih jauh tentang operasi hitung bentuk aljabar, perlu dipahami tiga sifat berikut:
