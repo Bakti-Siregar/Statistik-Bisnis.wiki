@@ -1,11 +1,6 @@
 Pada bab ini kita akan mencoba memahami konsep dasar penggunaan R. Materi yang akan dibahas adalah sebagai Berikut: 
 
-1. [Operasi Aljabar](https://www.advernesia.com/blog/matematika/operasi-hitung/)
-2. [Tipe Data]()
-3. [Vektor]()
-4. [Matriks]()
-5. [List (Vector yang berisi Data)]()
-6. [Data Frame (Kumpulan List atau Dataset)]()
+![Pendahuluan R](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/Images/Pendahluan-R.png?raw=true)
 
 # 1. Operasi Aljabar
 
