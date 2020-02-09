@@ -222,6 +222,8 @@ c = c(TRUE, FALSE, TRUE)
 df = data.frame(a, b, c)                         # df adalah sebuah dataframe
 df[3,2]                                          # ambil df pada baris 3 dan kolom 3 
 ```
+Berbicara tentang data frame lebih dalam akan dibahas pada pebahasan Statistik Bisnis Lanjut. Untuk mengintip materinya silahkan klik [disini](https://github.com/Bakti-Siregar/Metodologi_Penelitian/wiki/B.-Interface-Data).
+
 
 [**Home**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki) **<<~>>** [**Data Kualitatif**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/B~Data-Kualitatif)
 
