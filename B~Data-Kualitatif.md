@@ -17,7 +17,7 @@ names(data)                           # memeriksa nama variabel observasi
 dim(data)                             # memeriksa dimensi data
 str(data)                             # memerikasa struktur data
 ```
-**catatan**, baca file csv online: 
+**Catatan**, baca file csv online: 
 
 ```yaml
 data <- read.csv("https://raw.githubusercontent.com/Bakti-Siregar/Statistik-Bisnis/master/dataset/Survey-Bisnis.csv")
@@ -27,17 +27,22 @@ data <- read.csv("https://raw.githubusercontent.com/Bakti-Siregar/Statistik-Bisn
 
 Distribusi frekuensi variabel data adalah ringkasan dari kemunculan data dalam kumpulan kategori yang tidak tumpang tindih.
 
-** Contoh 1**
+**Contoh 1**
 
 Dalam kumpulan data [survey bisnis](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/dataset/Survey-Bisnis.csv), distribusi frekuensi variabel **Kota** adalah ringkasan banyaknya bisnis yang dilakukan survey pada setiap kota.
 
 ```yaml
 data = read.csv("Survey-Bisnis.csv")  # baca file csv lokal (PC kamu)
 kota = data$Kota                      # filter data kota saja
-frek-kota = table(school)             # gunakan "table" untuk menghitung frekuensi
+frek-kota = table(kota)               # gunakan "table" untuk menghitung frekuensi
 frek-kota                             # melihat hasil
 frek-kota = cbind(frek-kota)          # digunakan untuk mengurutkan data berdasarkan kolom
+table(data$Kota, data$Jenis.Bisnis)   # membuat table berdasarakan Kota data Jenis Bisnis
 ```
+
+**Latihan:**
+1. Hitunglah frekuensi jenis bisnis pada data [survey bisnis](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/dataset/Survey-Bisnis.csv).
+2. Temukan jenis bisnis yang paling banyak dan ada dikota mana?
 
 
 [**Pendahuluan R**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/A~Pendahuluan-R) **<<~>>** [**Data Kuantitatif**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/C~Data-Kuantitatif)
