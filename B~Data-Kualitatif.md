@@ -12,14 +12,16 @@ Setelah pengaturan direktori penyimpanan, kemudian anda dapat terkoneksi dengan 
 
 ```yaml
 data <- read.csv("Survey-Bisnis.csv") # baca file csv lokal (PC kamu)
-data <- read.csv("https://raw.githubusercontent.com/Bakti-Siregar/Statistik-Bisnis/master/dataset/Survey-Bisnis.csv") # baca file csv online 
 head(data)                            # print data data teratas
 names(data)                           # memeriksa nama variabel observasi
 dim(data)                             # memeriksa dimensi data
 str(data)                             # memerikasa struktur data
 ```
+**catatan**, baca file csv online: 
 
-
+```yaml
+data <- read.csv("https://raw.githubusercontent.com/Bakti-Siregar/Statistik-Bisnis/master/dataset/Survey-Bisnis.csv")
+```
 
 
 
