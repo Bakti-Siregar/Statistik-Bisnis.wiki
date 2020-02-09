@@ -102,6 +102,8 @@ frekuensi_relatif=frek_kota/nrow(data) # menghitung frekuensi relatif
 pie(frekuensi_relatif)                 # terapkan fungsi "pie" 
 ```
 
+
+
 [**Pendahuluan R**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/A~Pendahuluan-R) **<<~>>** [**Data Kuantitatif**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/C~Data-Kuantitatif)
 
 # Penulis:
