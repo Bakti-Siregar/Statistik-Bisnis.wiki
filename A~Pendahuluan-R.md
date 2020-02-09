@@ -1,14 +1,13 @@
 Pada bab ini kita akan mencoba memahami konsep dasar penggunaan R. Materi yang akan dibahas adalah sebagai Berikut: 
 
-* [Operasi Aljabar](https://www.advernesia.com/blog/matematika/operasi-hitung/)
-* [Hukum Asosiatif, Komutatif dan Distributif](https://idschool.net/smp/operasi-hitung-bentuk-aljabar/)
-* [Tipe Data]()
-* [Vektor]()
-* [Matriks]()
-* [List (Vector yang berisi Data)]()
-* [Data Frame (Kumpulan List atau Dataset)]()
+1. [Operasi Aljabar](https://www.advernesia.com/blog/matematika/operasi-hitung/)
+2. [Tipe Data]()
+3. [Vektor]()
+4. [Matriks]()
+5. [List (Vector yang berisi Data)]()
+6. [Data Frame (Kumpulan List atau Dataset)]()
 
-# Operasi Aljabar
+# 1. Operasi Aljabar
 
 Setelah anda membuka R di PC anda, ada konsol yang menunggu input dengan simbol (>), Anda dapat memasukkan angka dan melakukan perhitungan seperti terlihat berikut ini:
 
@@ -25,8 +24,6 @@ Operasi hitung bilangan pada dasarnya dibedakan menjadi 4 jenis operasi hitung d
 | Tanda Kurung   |    ()       |  (7 + 8) × (4 - 2)   |   15 × 2 |
 | Perpangkatan   |     ^       |          3^2         |   3x3x3  |
 | Operasi Akar   |   sqrt()    |sqrt(9) atau (9)^(1/2)|     3    |  
-
-# Hukum Asosiatif, Komutatif dan Distributif
 
 Operasi hitung bentuk aljabar dapat berupa perkalian satu suku dengan dua suku, perkalian dua suku dengan dua suku dua, pembagian bentuk aljabar, dan perpangkatan bentuk aljabar. Sebelum memahami lebih jauh tentang operasi hitung bentuk aljabar, perlu dipahami tiga sifat berikut:
 
