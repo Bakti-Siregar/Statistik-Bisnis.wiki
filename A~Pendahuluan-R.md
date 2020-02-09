@@ -132,14 +132,19 @@ help("sub")                                      # melihat bantuan dokumentasi
 
 # 3. Vektor (vector)
 
-Vektor adalah urutan elemen data dengan tipe dasar yang sama. Anggota dalam vektor secara resmi disebut komponen. Namun demikian, kita hanya akan menyebut vector sebagai anggota dalam tulisan ini.
+Vektor adalah urutan elemen data dengan tipe dasar yang sama. Anggota dalam vektor secara resmi disebut komponen. Namun demikian, kita hanya akan menyebut vector sebagai anggota dalam tulisan ini. Berikut ini adalah koding yang sangat penting untuk dipelajari.
 
 ```
 x= c(2,3,5)                                      # vektor yang berisi tiga nilai numerik 2, 3 dan 5.
 y= c(TRUE,FALSE,TRUE,FALSE,FALSE)                # vektor yang berisi nilai-nilai logis
-z= c ("aa", "bb", "cc", "dd", "ee")              # vektor dapat berisi string karakter.
-length(z)                                        # untuk menghitung berapa banyak data
 kombinasi = c(x,y)                               # kombinasi vector (mengabungkan)
+z= c ("aa", "bb", "cc", "dd", "ee")              # vektor dapat berisi string karakter.
+z[4]                                             # mengambil (index) data pada posisi ke 4
+z[-4]                                            # menghapus data pada posisi ke 4
+z[c(2, 3)]                                       # mengambil data pada posisi 2 dan 3
+z[2:4]                                           # mengambil data pada interval 2 hingga 4
+z[c(2, 3, 3)]                                    # duplikat data 
+length(z)                                        # untuk menghitung berapa banyak data
 ```
 
 ## 3.1 Aritmatika Vektor 
@@ -164,8 +169,59 @@ u = c(10, 20, 30)                                # definisikan vektor u
 v = c(1, 2, 3, 4, 5, 6, 7, 8, 9)                 # definisikan vektor v
 u + v                                            # penjumalah u dan v akan didaur ulang
 ```
+# 4. Matriks (Matrix) 
 
+Matriks adalah kumpulan elemen data yang disusun dalam tata letak persegi dua dimensi. Untuk membentuk matriks dengan menggunakan R perhatikan koding berikut:
 
+```
+A = matrix( c(1, 2, 3, 4, 5, 6),                 # semua elemen yang akan dibentuk menjadi matriks
+               nrow=2,                           # tentukan jumlah barisnya 
+               ncol=3,                           # tentukan jumlah kolomnya
+               byrow = TRUE)                     # isi matriks tersebut berdasarkan baris
+A                                                # print matriks yang dibentuk
+A[2, 3]                                          # ambil data matriks A pada baris 2 dan kolom 3
+A[ ,c(1,3)]                                      # ambil data kolom 1 dan 3
+```
+
+Jika anda menetapkan/mengganti nama ke baris dan kolom suatu matriks, maka dengan mudah anda dapat mengakses elemen tersebut dengan nama saja.
+
+```
+dimnames(A) = list( 
+              c("baris1", "baris2"),             # ganti nama baris matriks A
+              c("kolom1", "kolom2", "kolom3"))   # ganti nama kolom matriks A
+A                                                # print A 
+A["baris2", "kolom3"]                            # elemen di baris ke-2, kolom ke-3
+t(A)                                             # transpose A (baris menjadi kolom)
+cbind(A, A)                                      # kombinasikan matriks berdasarkan kolom    
+rbind(A, A)                                      # kombinasikan matriks berdasarkan baris     
+c(A)                                             # mendekonstruksi matriks dengan menerapkan fungsi c
+```
+
+# 5. List (Vector yang berisi Data)
+
+List adalah vektor generik yang berisi objek lain. Misalnya, variabel x berikut adalah daftar yang berisi salinan tiga vektor a, b, dan c.
+
+```
+a = c(2, 3, 5) 
+b = c("aa", "bb", "cc", "dd", "ee") 
+c = c(TRUE, FALSE, TRUE, FALSE, FALSE) 
+x = list(n, s, b)                                # x berisi salinan a, b, dan c
+x[2]                                             # slice berisi anggota kedua x
+x[[2]][1] = "zz"                                 # kita dapat mengubah kontennya secara langsung
+b                                                # check elemen pada b tidak berubah
+```
+
+# 6. Data Frame (Kumpulan List atau Dataset)
+
+Data Frame digunakan untuk menyimpan tabel data. Ini adalah daftar vektor dengan panjang yang sama. Sebagai contoh, variabel df berikut adalah bingkai data yang berisi tiga vektor a, b, c.
+
+```
+a = c(2, 3, 5) 
+b = c("aa", "bb", "cc") 
+c = c(TRUE, FALSE, TRUE) 
+df = data.frame(a, b, c)                         # df adalah sebuah dataframe
+df[3,2]                                          # ambil df pada baris 3 dan kolom 3 
+```
 
 [**Home**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki) **<<~>>** [**Data Kualitatif**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/B~Data-Kualitatif)
 
