@@ -11,7 +11,7 @@ Untuk setting direktori penyimpanan data dapat juga dilakukan manual (Setelah bu
 Setelah pengaturan direktori penyimpanan, kemudian anda dapat terkoneksi dengan data 
 
 ```yaml
-data <- read.csv("Survey-Bisnis.csv") # baca file csv lokal (PC kamu)
+data = read.csv("Survey-Bisnis.csv")  # baca file csv lokal (PC kamu)
 head(data)                            # print data data teratas
 names(data)                           # memeriksa nama variabel observasi
 dim(data)                             # memeriksa dimensi data
@@ -23,6 +23,21 @@ str(data)                             # memerikasa struktur data
 data <- read.csv("https://raw.githubusercontent.com/Bakti-Siregar/Statistik-Bisnis/master/dataset/Survey-Bisnis.csv")
 ```
 
+# 1. Distribusi Frekuensi Data Kualitatif
+
+Distribusi frekuensi variabel data adalah ringkasan dari kemunculan data dalam kumpulan kategori yang tidak tumpang tindih.
+
+** Contoh 1**
+
+Dalam kumpulan data [survey bisnis](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/dataset/Survey-Bisnis.csv), distribusi frekuensi variabel **Kota** adalah ringkasan banyaknya bisnis yang dilakukan survey pada setiap kota.
+
+```yaml
+data = read.csv("Survey-Bisnis.csv")  # baca file csv lokal (PC kamu)
+kota = data$Kota                      # filter data kota saja
+frek-kota = table(school)             # gunakan "table" untuk menghitung frekuensi
+frek-kota                             # melihat hasil
+frek-kota = cbind(frek-kota)          # digunakan untuk mengurutkan data berdasarkan kolom
+```
 
 
 [**Pendahuluan R**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/A~Pendahuluan-R) **<<~>>** [**Data Kuantitatif**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/C~Data-Kuantitatif)
