@@ -1,6 +1,6 @@
 Pada bab ini kita akan mencoba memahami konsep dasar penggunaan R. Materi yang akan dibahas adalah sebagai Berikut: 
 
-![Pendahuluan R](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/Images/Pendahluan-R.png?raw=true)
+![Pendahuluan R](https://raw.githubusercontent.com/Bakti-Siregar/Statistik-Bisnis/master/Images/Pendahuluan-R.svg)
 
 # 1. Operasi Aljabar
 
