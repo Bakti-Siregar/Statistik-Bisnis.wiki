@@ -106,7 +106,29 @@ pie(frekuensi_relatif,col = 1:6)       # terapkan fungsi "pie" dengan warna
 **Latihan:**
 Buatlah grafik pie yang memperlihatkan frekuensi survey pada setiap kota dan perlihatkan nilainya!
 
+# 5. Kategori Statistik
 
+Dalam data survey bisnis tersebut, setiap unit bisnis diklfikasikan menurut kota dimana bisnis itu berada. Setiap unit bisnis dapat ditandai dengan berbagai deskriptive statistiknya, seperti rata-rata pendapatan mingguan, rata-rata jumlah karyawan, dll.
+
+**Contoh 5**
+
+Misalkan kita ingin tahu dikota mana yang memiliki rata-rata pendapatan mingguan tertinggi. Perhatikan dan cobalah menggunakan koding dibawah ini:
+
+```yaml
+data = read.csv("Survey-Bisnis.csv")         # baca file csv lokal (PC kamu)
+kota = data$Kota                             # filter data kota saja
+index_jakarta = kota == "Jakarta"            # vektor indeks logis untuk data Jakarta
+kota_jakarta = data[index_jakarta, ]         # mengambil data survey di kota Jakarta
+mean(kota_jakarta$Pendapatan.Mingguan.Kotor) # rata-rata pendapatan mingguan di kota Jakarta
+tapply(data$Pendapatan.Mingguan.Kotor,
+       data$Kota,mean)                       # rata-rata pendapatan mingguan setiap kota
+```
+
+**Latihan:**
+1. Carilah unit bisnis yang memiliki pendapatan mingguan diatas rata-rata!
+2. Kota manakah yang memiliki rata pendapatan mingguan yang paling tinggi?
+3. Hitunglah banyaknya frekuensi jumlah karyawan di setiap kota!
+4. Buatlah grafik batang untuk memperlihatkan pendapatan mingguan rata-rata dan jumlah karyawan disetiap kota!
 
 
 [**Pendahuluan R**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/A~Pendahuluan-R) **<<~>>** [**Data Kuantitatif**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/C~Data-Kuantitatif)
