@@ -1,6 +1,8 @@
 # Definisi
 
-Data kuantitatif merupakan data numerik yang biasanya menunjukkan pengukuran suatu fenomena tertentu dengan angka. Berikut ini beberapa contoh data kuantitatif sekadar untuk diketahui.
+Data kuantitatif merupakan data numerik yang biasanya menunjukkan pengukuran suatu fenomena tertentu dengan angka. 
+
+**Contoh data kuantitatif**
 
 * ”Nilai tukar rupiah terhadap dollar Amerika melemah ke angka 15.000 rupiah”. Kalimat tersebut bisa digunakan sebagai contoh data kuantitatif. Angkanya jelas di situ, yaitu melemah menjadi 15.000 rupiah.
 
