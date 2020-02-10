@@ -80,7 +80,7 @@ data = read.csv("Survey-Bisnis.csv")   # baca file csv lokal (PC kamu)
 kota = data$Kota                       # filter data kota saja
 frek_kota = table(kota)                # gunakan "table" untuk menghitung frekuensi
 barplot(frek_kota)                     # terapkan fungsi "barplot"
-barplot(frek_kota,col=1:6)             # terapkan fungsi "barplot"
+barplot(frek_kota,col=1:6)             # terapkan fungsi "barplot" dengan warna
 ?barplot                               # untuk informasi lebih lanjut
 ```
 
@@ -100,7 +100,12 @@ kota = data$Kota                       # filter data kota saja
 frek_kota = table(kota)                # gunakan "table" untuk menghitung frekuensi
 frekuensi_relatif=frek_kota/nrow(data) # menghitung frekuensi relatif
 pie(frekuensi_relatif)                 # terapkan fungsi "pie" 
+pie(frekuensi_relatif,col = 1:6)       # terapkan fungsi "pie" dengan warna
+?pie                                   # untuk info lebih lanjut
 ```
+**Latihan:**
+Buatlah grafik pie yang memperlihatkan frekuensi survey pada setiap kota dan perlihatkan nilainya!
+
 
 
 
