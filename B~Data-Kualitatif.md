@@ -13,7 +13,7 @@ Data kualitatif adalah data naratif atau deskriptif yang menjelaskan tentang kua
 * ”Beijing lebih macet dan udaranya lebih kotor dari pada Jakarta. Kalimat tersebut berisi perbandingan dua kota yang menunjukkan kota mana yang lebih macet dan kotor udaranya. Informasi mengenai kualitas fenomena dari kalimat tersebut jelas, yaitu macet dan udara kotor.
 
 
-Langkah-langkah yang harus dilakukan dengan menggunakan R:
+Langkah-langkah yang harus dilakukan untuk mengolah data kualitatif dengan menggunakan R:
 
 ```yaml
 getwd()                                # periksa direktori project anda saat ini
