@@ -1,6 +1,19 @@
 # Definisi
 
-Data kualitatif adalah data naratif atau deskriptif yang menjelaskan tentang kualitas suatu fenomena. Kualitas suatu fenomena tersebut biasanya tidak mudah atau tidak bisa diukur secara numerik. Sebagaimana sudah disinggung di awal, data kualitatif digunakan untuk riset kualitatif dimana objek yang diteliti tidak bisa diukur dengan mudah. Langkah-langkah yang harus dilakukan dengan menggunakan R:
+Data kualitatif adalah data naratif atau deskriptif yang menjelaskan tentang kualitas suatu fenomena. Kualitas suatu fenomena tersebut biasanya tidak mudah atau tidak bisa diukur secara numerik. Sebagaimana sudah disinggung di awal, data kualitatif digunakan untuk riset kualitatif dimana objek yang diteliti tidak bisa diukur dengan mudah. 
+
+**Contoh Data Kulitatif**
+
+* “Sarjana kesulitan buka usaha karena tidak punya modal”. Kalimat tersebut bisa digunakan sebagai contoh data kualitatif. Jika kita mencermati kalimat tersebut, kita mengetahui siapa yang kesulitan, kesulitan apa, dan kenapa kesulitan. Dari kalimat itu, kita juga tidak bisa mengetahui informasi mengenai kuantitas tertentu, misalnya berapa sarjana yang kesulitan, berapa modal yang dibutuhkan, dan sebagainya.
+
+* ”Orang Indonesia lebih tinggi dari pada orang Jepang”. Informasi yang diberikan dari kalimat tersebut adalah informasi kualitatif karena menunjukkan kualitas sesuatu, yaitu tinggi badan. Namun kita tidak mengetahui berapa tinggi badan orang Indonesia dan berapa tinggi badan orang Jepang. Dengan kata lain, data tersebut tidak mememberikan informasi mengenai kuantitas tertentu.
+
+* ”Kemacetan di Jakarta dipengaruhi oleh buruknya pelayanan transportasi umum”. Contoh data kualitatif tersebut menunjukkan kualitas suatu fenomena, yaitu kemacetan dan buruknya pelayanan transportasi publik. Lagi-lagi, kita tidak bisa mengetahui, misalnya berapa km panjang kemacetan yang terjadi, dan sebagainya.
+
+* ”Beijing lebih macet dan udaranya lebih kotor dari pada Jakarta. Kalimat tersebut berisi perbandingan dua kota yang menunjukkan kota mana yang lebih macet dan kotor udaranya. Informasi mengenai kualitas fenomena dari kalimat tersebut jelas, yaitu macet dan udara kotor.
+
+
+Langkah-langkah yang harus dilakukan dengan menggunakan R:
 
 ```yaml
 getwd()                                # periksa direktori project anda saat ini
