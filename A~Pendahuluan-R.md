@@ -228,7 +228,7 @@ Email : siregarbakti@gmail.com / siregar.bakti@matanauniversity.ac.id <br>
 No.Whatsapp: 081369552544
 
 
-```{r quiz6, echo=FALSE}
+`{r quiz6, echo=FALSE}
 quiz(caption = "Soal No.6",
   question("Bagaimana cara menuliskan **10000 tambah 4321 dibagi 2** di dalam R?",
   answer("10000+4321/2"),
@@ -242,4 +242,4 @@ quiz(caption = "Soal No.6",
   random_answer_order = TRUE
   )
 )
-```
+`
