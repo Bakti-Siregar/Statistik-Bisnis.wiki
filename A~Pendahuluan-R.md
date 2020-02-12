@@ -226,3 +226,20 @@ Berbicara tentang data frame lebih dalam akan dibahas pada pebahasan Statistik B
 Bakti Siregar, M.Sc <br>
 Email : siregarbakti@gmail.com / siregar.bakti@matanauniversity.ac.id <br>
 No.Whatsapp: 081369552544
+
+
+```{r quiz6, echo=FALSE}
+quiz(caption = "Soal No.6",
+  question("Bagaimana cara menuliskan **10000 tambah 4321 dibagi 2** di dalam R?",
+  answer("10000+4321/2"),
+  answer("(10000+4321);2"),
+  answer("10000+4321:2"),
+  answer("(10000+4321)/2",correct = TRUE),
+  correct = "Waooo, luar bias.",
+  type = "multiple",
+  incorrect = "OMG, ampunilah Hambamu salah lagi",
+  submit_button = "Simpan Jawaban",
+  random_answer_order = TRUE
+  )
+)
+```
