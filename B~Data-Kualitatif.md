@@ -56,7 +56,7 @@ table(data$Kota, data$Jenis.Bisnis)    # membuat table berdasarakan Kota dan Jen
 ```
 
 **Latihan:**
-1. Hitunglah frekuensi jenis bisnis yang dilakukan di setiap kota pada data [survey bisnis](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/dataset/Survey-Bisnis.csv).
+1. Hitunglah frekuensi jenis bisnis yang dilakukan pada data [survey bisnis](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/dataset/Survey-Bisnis.csv).
 2. Temukan jenis bisnis yang paling banyak dan ada dikota mana?
 
 # 2. Distribusi Frekuensi Relatif dari Data Kualitatif
