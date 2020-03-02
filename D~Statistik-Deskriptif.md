@@ -172,6 +172,8 @@ Sekarang Anda harus melihat opsi "Data Analysis" di bawah tab "DATA".
 
 Klik "Data Analysis", Anda akan melihat semua teknik analisis yang tersedia seperti Anova, T-Test, F-test, Korelasi, Histogram, Regresi, Statistik Deskriptif dan banyak lagi didalam tools ini.
 
+![](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/Images/step6.png)
+
 ## 2.2 Cara menggunakan Statistik Deskriptif di Excel
 
 * Contoh 1
