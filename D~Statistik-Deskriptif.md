@@ -4,7 +4,7 @@ Untuk meringkas informasi yang tersedia dalam statistik dikenal sebagai statisti
 
 
 
-[**Deskriptif Statistik**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/D~Deskriptif-Statistik) **<<~>>** [**Distribusi Probabilitas**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/E~Distribusi-Probabilitas)
+[**Data Kuantitatif**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/C~Data-Kuantitatif) **<<~>>** [**Distribusi Probabilitas**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/E~Distribusi-Probabilitas)
 
 # Penulis:
 Bakti Siregar, M.Sc <br>
