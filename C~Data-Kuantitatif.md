@@ -12,7 +12,7 @@ Data kuantitatif merupakan data numerik yang biasanya menunjukkan pengukuran sua
 
 
 
-[**Data Kualitatif**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/B~Data-Kualitatif) **<<~>>** [**Proses Numerik**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/D~Proses-Numerik)
+[**Data Kualitatif**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/B~Data-Kualitatif) **<<~>>** [**Deskripsi Statistik**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/E~Deskripsi-Statistik)
 
 # Penulis:
 Bakti Siregar, M.Sc <br>
