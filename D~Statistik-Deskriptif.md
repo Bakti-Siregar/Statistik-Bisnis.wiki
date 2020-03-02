@@ -7,6 +7,7 @@ Seperti yang kita tahu, Statistik adalah sekumpulan prosedur untuk mengumpulkan,
 
 Statistik Deskriptif membantu kita untuk menyederhanakan data dalam jumlah besar dengan cara yang logis. Data yang banyak direduksi dan diringkas sehingga lebih sederhana dan lebih mudah diinterpretasi. Berikut adalah poin-poin yang biasanya diamati dalam Statistik Deskriptif:
 
+<centet>
 | Rerata         |     Variansi         | 
 |:--------------:|:--------------------:|
 |  Median        | Standar deviasi      |
@@ -15,7 +16,7 @@ Statistik Deskriptif membantu kita untuk menyederhanakan data dalam jumlah besar
 | Interval       |  Momen sentral       |
 | Interkuartil   |Kecondongan (Skewness)|
 | Box Plot       | Kurtosis             |
-
+</centet>
 
 
 
