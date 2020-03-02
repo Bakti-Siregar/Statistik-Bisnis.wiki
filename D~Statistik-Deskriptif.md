@@ -148,11 +148,36 @@ kurtosis(durasi)                          # menerapkan fungsi kurtosis
 Ms. Excel juga memiliki fungsi untuk statistik deskriptif, alat bawaan ini terletak di tab "DATA" dan kemudian dalam "Data Analysis" dan kemudian pilih metode  "Descriptive Statistics" untuk statistik deskriptif dari data anda.
 
 
-## 2.1 Langkah-langkah untuk Mengaktifkan Statistik Deskriptif di Excel
+## 2.1 Aktifasi Statistik Deskriptif di Excel
 
-Langkah 1: Buka Ms. Exel > File > Options.
+* Langkah 1: Buka Ms. Exel > File > Options.
 
 ![](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/Images/step1.png)
+
+* Langkah 2: Klik Add-ins
+
+![](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/Images/step2.png)
+
+* Langkah 3: Di bawah Add-in di sebelah kanan Anda akan melihat semua Aplikasi tidak aktif. Pilih Analysis Toolpak dan klik GO.
+
+![](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/Images/step3.png)
+
+* Langkah 4: Sekarang Anda akan memiliki semua peralatan tambahan yang tersedia untuk excel Anda. Pilih Analysis Toolpak dan klik OK.
+
+![](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/Images/step4.png)
+
+Sekarang Anda harus melihat opsi "Data Analysis" di bawah tab "DATA".
+
+![](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/Images/step5.png)
+
+Klik "Data Analysis", Anda akan melihat semua teknik analisis yang tersedia seperti Anova, T-Test, F-test, Korelasi, Histogram, Regresi, Statistik Deskriptif dan banyak lagi didalam tools ini.
+
+## 2.2 Cara menggunakan Statistik Deskriptif di Excel
+
+* Contoh 1
+
+Sekarang, lihat data sederhana dari tes yang mencakup skor 10 siswa. Dengan menggunakan data skor ini, kita perlu analisis data Statistik Deskriptif.
+
 
 
 [**Data Kuantitatif**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/C~Data-Kuantitatif) **<<~>>** [**Distribusi Probabilitas**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/E~Distribusi-Probabilitas)
