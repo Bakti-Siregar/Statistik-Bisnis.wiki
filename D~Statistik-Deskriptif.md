@@ -7,7 +7,6 @@ Seperti yang kita tahu, Statistik adalah sekumpulan prosedur untuk mengumpulkan,
 
 Statistik Deskriptif membantu kita untuk menyederhanakan data dalam jumlah besar dengan cara yang logis. Data yang banyak direduksi dan diringkas sehingga lebih sederhana dan lebih mudah diinterpretasi. Berikut adalah poin-poin yang biasanya diamati dalam Statistik Deskriptif:
 
-<centet>
 | Rerata         |     Variansi         | 
 |:--------------:|:--------------------:|
 |  Median        | Standar deviasi      |
@@ -16,9 +15,15 @@ Statistik Deskriptif membantu kita untuk menyederhanakan data dalam jumlah besar
 | Interval       |  Momen sentral       |
 | Interkuartil   |Kecondongan (Skewness)|
 | Box Plot       | Kurtosis             |
-</centet>
 
 
+Rerata dari variabel observasi adalah ukuran numerik dari lokasi pusat dari nilai data. Ini adalah jumlah nilai datanya dibagi dengan jumlah data. Oleh karena itu, untuk sampel data ukuran n, mean sampelnya didefinisikan sebagai berikut:
+
+```
+faithful                                 # Contoh dataset yang ada dalam R
+durasi = faithful$eruptions              # durasi erupsi gunung berapi (faithful)
+mean(durasi)                             # menerapkan fungsi rata-rata 
+```
 
 
 
