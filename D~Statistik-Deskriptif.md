@@ -176,9 +176,7 @@ Klik "Data Analysis", Anda akan melihat semua teknik analisis yang tersedia sepe
 
 ## 2.2 Cara menggunakan Statistik Deskriptif di Excel
 
-* Contoh 1
-
-Sekarang, lihat data sederhana dari tes yang mencakup skor 10 siswa. Dengan menggunakan data skor ini, kita perlu analisis data Statistik Deskriptif.
+Untuk contoh penggunaan Statistik Deskriptif di Excel ini dapat di download [disini](). Penjelasan lebih lanjut akan dipraktekan dalam kelas.
 
 
 
