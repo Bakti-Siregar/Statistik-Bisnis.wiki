@@ -1,6 +1,29 @@
 # Apa itu Statistik Deskriptif?
 
-Untuk meringkas informasi yang tersedia dalam statistik dikenal sebagai statistik deskriptif dan di excel juga kami memiliki fungsi untuk statistik deskriptif, alat inbuilt ini terletak di tab data dan kemudian dalam analisis data dan kami akan menemukan metode untuk statistik deskriptif, teknik ini juga memberi kita berbagai jenis opsi keluaran.
+Seperti yang kita tahu, Statistik adalah sekumpulan prosedur untuk mengumpulkan, mengukur, mengklasifikasi, menghitung, menjelaskan, mensintesis, menganalisis, dan menafsirkan data kuantitatif yang diperoleh secara sistematis. Secara garis besar, statistik dibagi menjadi dua komponen utama, yaitu Statistik Deskriptif dan Statistik inferensial. 
+
+* Statistik deskriptif menggunakan prosedur numerik dan grafis dalam meringkas gugus data dengan cara yang jelas dan dapat dimengerti. 
+* Statistik inferensial menyediakan prosedur untuk menarik kesimpulan tentang populasi berdasarkan sampel yang kita amati. 
+
+Statistik Deskriptif membantu kita untuk menyederhanakan data dalam jumlah besar dengan cara yang logis. Data yang banyak direduksi dan diringkas sehingga lebih sederhana dan lebih mudah diinterpretasi. Berikut adalah poin-poin yang biasanya diamati dalam Statistik Deskriptif:
+
+* Rerata
+* Median
+* Kuartil
+* Persentil
+* Interval
+* Interkuartil
+* Box Plot
+* Variansi
+* Standar deviasi
+* Kovariansi
+* Koefisien Korelasi
+* Momen sentral
+* Kecondongan (Skewness)
+* Kurtosis
+
+
+
 
 
 
