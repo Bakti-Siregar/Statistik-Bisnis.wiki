@@ -7,20 +7,16 @@ Seperti yang kita tahu, Statistik adalah sekumpulan prosedur untuk mengumpulkan,
 
 Statistik Deskriptif membantu kita untuk menyederhanakan data dalam jumlah besar dengan cara yang logis. Data yang banyak direduksi dan diringkas sehingga lebih sederhana dan lebih mudah diinterpretasi. Berikut adalah poin-poin yang biasanya diamati dalam Statistik Deskriptif:
 
-* Rerata
-* Median
-* Kuartil
-* Persentil
-* Interval
-* Interkuartil
-* Box Plot
-* Variansi
-* Standar deviasi
-* Kovariansi
-* Koefisien Korelasi
-* Momen sentral
-* Kecondongan (Skewness)
-* Kurtosis
+| Rerata         |     Variansi         | 
+|:--------------:|:--------------------:|
+|  Median        | Standar deviasi      |
+| Kuartil        |  Kovariansi          |
+| Persentil      |Koefisien Korelasi    |  
+| Interval       |  Momen sentral       |
+| Interkuartil   |Kecondongan (Skewness)|
+| Box Plot       | Kurtosis             |
+
+
 
 
 
