@@ -176,7 +176,7 @@ Klik "Data Analysis", Anda akan melihat semua teknik analisis yang tersedia sepe
 
 ## 2.2 Cara menggunakan Statistik Deskriptif di Excel
 
-Untuk contoh penggunaan Statistik Deskriptif di Excel ini dapat di download [disini](). Penjelasan lebih lanjut akan dipraktekan dalam kelas.
+Untuk contoh penggunaan Statistik Deskriptif di Excel ini dapat di download [disini](https://github.com/Bakti-Siregar/Statistik-Bisnis/raw/master/dataset/Statistik-Deskriptif.xlsx). Penjelasan lebih lanjut akan dipraktekan dalam kelas.
 
 
 
