@@ -2,8 +2,8 @@
 
 * [Pendahuluan R](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/A~Pendahuluan-R)
 * [Data Kualitatif](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/B~Data-Kualitatif)
-* [Data Kuantitatif](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/C~Data-Kuantitatif)
-* [Proses Numerik](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/D~Proses-Numerik)
+* [Deskripsi Statistik](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/C~Data-Kuantitatif)
+* [Proses Numerik](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/D~-Deskripsi-Statistik)
 * [Distribusi Probabilitas](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/E~Distribusi-Probabilitas)
 * [Estimasi Interval](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/F~Estimasi-Interval)
 * [Pengujian Hipotesis](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/F~Estimasi-Interval)
