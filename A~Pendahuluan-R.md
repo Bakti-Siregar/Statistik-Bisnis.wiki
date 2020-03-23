@@ -30,7 +30,7 @@ Operasi hitung bentuk aljabar dapat berupa perkalian satu suku dengan dua suku, 
 
 # 2. Tipe Data
 
-Ada beberapa tipe data dalam R yang sering terjadi dalam perhitungan R. Meskipun tampaknya sepele, tipe data terkadang dapat membuat kita kesulitan dalam mengolah data. Oleh karena itu, kita akan mencoba memahaminya lebih baik dengan eksperimen langsung dengan kode R.
+Ada beberapa tipe data dalam R yang sering terjadi dalam perhitungan. Meskipun tampaknya sepele, tipe data terkadang dapat membuat kita kesulitan dalam mengolah data. Oleh karena itu, kita akan mencoba memahaminya lebih baik dengan eksperimen langsung dengan kode R.
 
 ## 2.1 Numerik (numeric)
 
