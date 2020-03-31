@@ -1,4 +1,15 @@
-test
+# Uji Distribusi Normal 
+
+Salah satu bentuk distribusi probabilitas yang penting peranannya dalam statistik inferensi adalah distribusi normal. Karena itu, setelah satu kelompok data mendapat perlakuan statistik deskriptif, dalam arti diketahui berapa rata-rata datanya, varians datanya dan sebagainya, maka sebelum dilakukan statistik inferensi, data tersebut sebaiknya dilakukan pengujian apakah data tersebut berdistribusi normal ataukah tidak. Hal ini sangat penting, karena jika ternyata data tersebut jauh dari asumsi sebuah distribusi data yang normal atau mendekati normal, maka pada kelompok data tersebut tidak bisa dilakukan uji hipotesis untuk data berdistribusi normal (statistic parametrik). Untuk kelompok data yang tidak berdistribusi normal, akan dilakukan pengujian statistik non parametrik. 
+
+## Contoh Kasus 
+
+PT Maju Jaya, sebuah perusahaan retail, melakukan pendataan terhadap 70 toko “Maju Terus” yang tersebar di berbagai daerah. Berikut adalah data omset (dalam juta rupiah/bulan) seluruh toko dalam jaringan retailnya: 
+
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
 
 
