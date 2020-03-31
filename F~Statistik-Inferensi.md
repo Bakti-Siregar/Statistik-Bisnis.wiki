@@ -1,37 +1,37 @@
 Setelah dilakukan uji terhadap suatu distribusi data, dan terbuktu bahwa data yang diuji berdistribusi normal atau mendekati suatu distribusi normal, maka selanjutnya dengan data tersebut bisa dilakukan berbagai inferensi dengan metode statistik parametrik. Jika distribusi data tidak berdistribusi normal, atau jauh dari kriteria distribusi normal, maka untuk inferensi digunakan metode statistik non parametrik. 
 
-## Uji Hipotesis 
+# Uji Hipotesis 
 
 Dalam melakukan uji hipotesis, ada banyak faktor yang menentukan seperti apa sampel yang diambil, berjumlah banyak atau hanya sedikit, apakah standar deviasi diketahui, apakah varians populasi diketahui, apa metode parametrik yang dipakai dan sebagainya. 
  
 Prosedur Uji Hipotesis:  
 
-### 1. Menentukan H0 dan H1:
+## 1. Menentukan H0 dan H1:
 * H0 adalah null hypothesis, 
 * H1 adalah alternative hypothesis. 
 
 Perlu dicatat bahwa: Antara H0 dan H1 selalu berlawanan. 
 
-### 2. Menentukan nilai statistik tabel:
+## 2. Menentukan nilai statistik tabel:
 
 Nilai statistik tabel atau nilai kritis biasanya dipengaruhi oleh:
 * Tingkat kepercayaan 
 * Derajat kebebasan 
 * Jumlah sampel yang diperoleh
 
-### 3. Menentukan nilai statistik 
+## 3. Menentukan nilai statistik 
 
 Hitung Nilai statistic hitung bergantung pada metode parametric yang digunakan. Dalam praktek, justru nilai statistic hitung inilah yang didapat dengan bantuan Excel. 
  
-### 4. Mengambil Keputusan 
+## 4. Mengambil Keputusan 
 
 Keputusan terhadap hipotesis di atas ditentukan dengan membandingkan nilai statistik  hitung dengan nilai kritis atau statistik tabel. 
 
-## Berbagai Metode Parametrik 
+# Berbagai Metode Parametrik 
 
 Sistematika penggunaan metode-metode statistic parametric untuk diterapkan pada berbagai kasus yaitu: 
 
-### 1. Inferensi terhadap Sebuah Rata-Rata Populasi
+## 1. Inferensi terhadap Sebuah Rata-Rata Populasi
 
 * Sampel Besar <br>
 Dalam kasus dimana jumlah sampel yang diambil cukup besar atau varians populasi diketahui, maka bisa dipakai rumus z. Yang dimaksud dengan sampel besar, sebenarnya tidak ada ketentuan yang tepat batas besar kecilnya suatu sampel, namun sebagai pedoman, jumlah lebih dari 30 sudah bisa dianggap sampel yang besar. 
@@ -39,7 +39,7 @@ Dalam kasus dimana jumlah sampel yang diambil cukup besar atau varians populasi 
 * Sampel Kecil <br> 
 Jika sampel kecil dan varians populasi tidak diketahui, maka bisa digunakan rumus t. 
  
-### 2. Inferensi Terhadap Dua Rata-Rata Populasi 
+## 2. Inferensi Terhadap Dua Rata-Rata Populasi 
 
 * Sampel Besar <br> 
 Metode yang digunakan adalah z test yang dimodifikasi.
@@ -47,7 +47,7 @@ Metode yang digunakan adalah z test yang dimodifikasi.
 * Sampel Kecil <br> 
 Metode yang digunakan adalah: t-test yang dimodifikasi, sampel bisa saling berhubungan (dependen) maupun tidak ada hubungannya (independen).
 
-## F test
+# F test
 Inferensi Terhadap Lebih Dari Dua Rata-Rata Populasi Untuk lebih dari dua rata-rata, misalnya tiga jenis sampel,dipakai analisi ANOVA yang bisa terdiri atas: 
 
 * Anova satu faktor 
