@@ -73,8 +73,9 @@ Sebuah perusahaan yang memproduksi dua buah produk, masing-masing merk AMOR dan 
 
 ## [Data disini](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/dataset/Amor-Cherri.xlsx?raw=true).
 
-## Langkah-Langkah Perhitungan Mencari Varians Populasi (σ2): 
+Langkah-Langkah Perhitungan: 
 
+## Mencari Varians Populasi (σ2) 
 Untuk menyelesaikan persoalan ini, dibuat terkebih dahulu perhitungan tersendiri untuk mencari varians populasi (σ2) untuk biaya promosi AMOR dan CHERRI dengan langkah-langkah sebagai berikut: 
 
 1. Tempatkan pointer di sel C1 dan ketik VARIANS POPULASI 
