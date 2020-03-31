@@ -71,11 +71,11 @@ Sebuah perusahaan yang memproduksi dua buah produk, masing-masing merk AMOR dan 
 | 35 |      21.5     |   31.5        |
  
 
-## [Data disini](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/dataset/Amor-Cherri.xlsx?raw=true).
+## [Data disini](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/dataset/Amor-Cherri.xlsx?raw=true)
 
-Langkah-Langkah Perhitungan: 
+## Langkah-Langkah Perhitungan: 
 
-## Mencari Varians Populasi (σ2) 
+### Mencari Varians Populasi (σ2) 
 Untuk menyelesaikan persoalan ini, dibuat terkebih dahulu perhitungan tersendiri untuk mencari varians populasi (σ2) untuk biaya promosi AMOR dan CHERRI dengan langkah-langkah sebagai berikut: 
 
 1. Tempatkan pointer di sel C1 dan ketik VARIANS POPULASI 
@@ -86,7 +86,48 @@ Tempatkan pointer di sel C3 lalu keik rumus untuk menghitung varians populasi me
 5. Menghitung varians populasi merk CHERRI: <br> 
 Tempatkan pointer di sel D3 lalu keik rumus untuk menghitung varians populasi merk AMOR yang data sampelnya ada di sel B2 sampai dengan sel B36: =VARP(B2:B36) Hasil varians tersebut adalah 9,5917 dan terdapat di sel D3. 
 
+### Mencari Z-hitung dan pengambilan keputusan 
 
+1. Pilih menu Tools, lalu buka pilihan Data Analysis. 
+2. Pilih z-Test Two Saple For Mean, lalu tekan OK, tampak gambar berikut: 
+
+![](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/Images/Statistik-Inferensi1.svg)
+
+3. Langkah pengisian: 
+
+* Untu inpur range, gerakkan pointer ke sel yang akan dituju, tahan tombol mouse dan gerakkan sampai ke sel akhir data. 
+* Ulangi prosedur tersebut untuk range data yang kedua. 
+* Untuk pengisian kolom Hypothesized Mean Diference, ketik angka 0, yang artinya kita menduga tidak ada perbedaan biaya promosi antara AMOR dan CHERRI. 
+* Untuk kolom labels, bisa dilewati atau diabaikan saja. 
+* Untuk kolom Alpha, ketik 0,05. 
+* Untuk pengisian variabel 1, ketik 6,6814. 
+* Untuk pengisian variabel 2, ketik 9,5917. 
+* Pengisian pilihan output (output options) Pilih output range dengan mengklik sisi kiri pilihan tersebut. Kemudian terlihat kotak panjang di sebelahnya. Letakkan pointer mouse pada kotak tersebut, lalu ketik E1 yang berarti output akan diletakkan mulai sel E1. 
+* Setelah seluruh pengisian dianggap benar, tekan OK untuk melihat output dari z test. 
+
+![](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/Images/Statistik-Inferensi2.svg)
+
+# Analisis Hasil 
+
+Langkah analisis: 
+
+## 1. Membuat hipotesis: Hipotesis untuk kasus z-TEST di atas adalah: 
+* H0:µ1=µ2 atau µ1-µ2=0 Artinya: tidak ada perbedaan antara biaya promosi merk AMOR dengan biaya promosi merk CHERRI. 
+* H1: µ1≠µ2 atau µ1-µ2≠0 Artinya: ada perbedaan antara biaya promosi merk AMOR dengan biaya promosi merk 
+
+## 2. Menentukan Z tabel dan Z hitung: 
+* Z tabel: Tingkat signifikansi adalah 5%, atau menjadi 5%/2 = 2,5 % (α = 0,025) untuk uji dua sisi. Luas kurva adalah 0,5-0,025=0,475 Dari tabel z untuk luas kurva 0,475 didapat angka z tabel atau z kritis sebesar ±1,96.
+* Z hitung: Dari hasil output computer, pada baris keterangan "z", didapat hasil z hitung sebesar -0,5573. 
+
+## 3. Pengambilan keputusan: 
+
+* Dasar pengambilan keputusan: <br>
+ Dengan membandingkan z tabel dan z hitung: - Jika z hitung > z tabel, maka H0 ditolak - Jika z hitung < z tabel, maka H0 diterima <br>
+ Dengan melihat nilai probabilitas (P-value): - Jika P-value < 0,05 maka H0 ditolak - Jika P-value > 0,05 maka H0 diterima 
+
+* Pengambilan keputusan: <br> 
+Dengan membandingkan z tabel dan z hitung: Karena z hitung kurang dari z tabel, maka H0 diterima, artinya tidak ada perbedaan yang nyata antara biaya promosi merk AMOR dengan biaya promosi merk CHERRI. <br>
+Dengan melihat nilai probabilitas (P-value): Karena P-value hasil perhitungan dari computer lebih dari 0,05, maka H0 diterima, artinya tidak ada perbedaan yang nyata antara rata-rata biaya promosi merk AMOR dengan rata-rata biaya promosi merk CHERRI.
 
 [**Distribusi Probabilitas**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/E~Distribusi-Probabilitas) **<<~>>** [**Goodness of Fit**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/G~Goodness-of-Fit)
 
