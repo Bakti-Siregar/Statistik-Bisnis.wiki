@@ -47,7 +47,8 @@ Setelah data (omset toko pada kolom B) dan nilai Z teoritis untuk distribusi nor
 
 1. Pilih menu Insert, lalu pilih Chart, pilih As New Sheet. 
 2. Tampak tampilan pengisian Chart Wizard, 
-3. Pengisian Chart Wizard ada lima step. Step 1 meminta pengisian Range input, karena input ada pada kolom E (data Omset) dan kolom D (data nilai Z), maka ketik: D2:E71 Perhatikan tanda data OMSET yang digunakan pada kolom E. 
+3. Pengisian Chart Wizard ada lima step. <br>
+Step 1 meminta pengisian Range input, karena input ada pada kolom E (data Omset) dan kolom D (data nilai Z), maka ketik: D2:E71 Perhatikan tanda data OMSET yang digunakan pada kolom E. 
 4. Tekan Next untuk melanjutkan ke step 2. 
 5. Step 2 memilih tipe gambar (chart tipe). Pilih tipe XY(Scatter) lalu tekan next untuk melanjutkan step 3. 
 6. Step selanjutnya meminta detail grafik XY. 
