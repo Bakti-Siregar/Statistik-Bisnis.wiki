@@ -1,4 +1,7 @@
-Welcome to the Statistik-Bisnis wiki!
+# Statistik Inferensi 
+
+Setelah dilakukan uji terhadap suatu distribusi data, dan terbuktu bahwa data yang diuji berdistribusi normal atau mendekati suatu distribusi normal, maka selanjutnya dengan data tersebut bisa dilakukan berbagai inferensi dengan metode statistik parametrik. Jika distribusi data tidak berdistribusi normal, atau jauh dari kriteria distribusi normal, maka untuk inferensi digunakan metode statistik non parametrik. 
+ 
 
 
 
