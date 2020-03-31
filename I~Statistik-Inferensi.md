@@ -31,7 +31,7 @@ Keputusan terhadap hipotesis di atas ditentukan dengan membandingkan nilai stati
 
 
 
-[**Kesalahan Tipe II**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/H~Kesalahan-Tipe-II) **<<~>>** [**Goodness of Fit**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/J~Goodness-of-Fit)
+[**Distribusi Probabilitas**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/E~Distribusi-Probabilitas) **<<~>>** [**Goodness of Fit**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/J~Goodness-of-Fit)
 
 # Penulis:
 Bakti Siregar, M.Sc <br>
