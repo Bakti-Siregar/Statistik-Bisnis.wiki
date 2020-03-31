@@ -16,7 +16,12 @@ PT Maju Jaya, sebuah perusahaan retail, melakukan pendataan terhadap 70 toko “
 |      ...      |       ...     |
 |       70	|      77.7     |
 
-Untuk bisa mengambil berbagai keputusan berdasarkan pada data di atas, manajer PT Maju Terus  bermaksud menguji apakah data di atas berdistribusi normal atau tidak. 
+Untuk bisa mengambil berbagai keputusan berdasarkan pada data di atas, manajer PT Maju Terus bermaksud menguji apakah data di atas berdistribusi normal atau tidak (dalam statistik wajib hukumnya).
+
+Langkah-Langkah Perhitungan Langkah pertama adalah data OMSET tersebut harus diurutkan dari omset terkecil hingga omset terbesar. Langkah-langkahnya adalah sebagai berikut: 
+
+1. Letakkan pointer pada sel B2, lalu sambil tetap menahan mouse, geser mouse hingga ke sel B71. Lalu lepaskan. 
+2. Pilih menu Data, lalu pilih pilihan Sort 
 
 
 [**Proses Numerik**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/D~Proses-Numerik) **<<~>>** [**Estimasi Interval**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/F~Estimasi-Interval)
