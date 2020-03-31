@@ -11,7 +11,6 @@
 * [Metode Non-parametrik](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/I~Metode-Non-parametrik)
 * [Regresi Linier Sederhana](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/J~Regresi-Linier-Sederhana)
 * [Regresi Linier Berganda](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/K~Regresi-Linier-Berganda)
-* [Regresi logistik](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/L~Regresi-logistik)
 
 
 [**Koding**](https://github.com/Bakti-Siregar/Statistik-Bisnis) **<<~>>** [**Pendahuluan R**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/A~Pendahuluan-R)
