@@ -6,28 +6,29 @@ Setelah dilakukan uji terhadap suatu distribusi data, dan terbuktu bahwa data ya
 
 Dalam melakukan uji hipotesis, ada banyak faktor yang menentukan seperti apa sampel yang diambil, berjumlah banyak atau hanya sedikit, apakah standar deviasi diketahui, apakah varians populasi diketahui, apa metode parametrik yang dipakai dan sebagainya. 
  
-## Prosedur Uji Hipotesis 
+## Prosedur Uji Hipotesis:  
 
-### Menentukan H0 dan H1:
+### 1. Menentukan H0 dan H1:
 * H0 adalah null hypothesis, 
 * H1 adalah alternative hypothesis. 
 
 Perlu dicatat bahwa: Antara H0 dan H1 selalu berlawanan. 
 
-### Menentukan nilai statistik tabel:
+### 2. Menentukan nilai statistik tabel:
 
 Nilai statistik tabel atau nilai kritis biasanya dipengaruhi oleh:
 * Tingkat kepercayaan 
 * Derajat kebebasan 
 * Jumlah sampel yang diperoleh
 
-### Menentukan nilai statistik 
+### 3. Menentukan nilai statistik 
 
 Hitung Nilai statistic hitung bergantung pada metode parametric yang digunakan. Dalam praktek, justru nilai statistic hitung inilah yang didapat dengan bantuan Excel. 
  
-### Mengambil Keputusan 
+### 4. Mengambil Keputusan 
 
 Keputusan terhadap hipotesis di atas ditentukan dengan membandingkan nilai statistik  hitung dengan nilai kritis atau statistik tabel. 
+
 
 
 [**Kesalahan Tipe II**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/H~Kesalahan-Tipe-II) **<<~>>** [**Goodness of Fit**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/J~Goodness-of-Fit)
