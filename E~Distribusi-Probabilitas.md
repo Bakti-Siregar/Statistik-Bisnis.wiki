@@ -29,12 +29,12 @@ Langkah-Langkah Perhitungan Langkah pertama adalah data OMSET tersebut harus diu
 
 Untuk melakukan uji normalitas, data tersebut perlu dilengkapi dengan membuat data Z secara teoritis dengan langkah-langkah sebagai berikut: 
 
-1. Membuat kolom order value. Mengubah bilangan 1-70(nomor toko) menjadi order value dengan rumus:
-* i/(n+1) 
-* dimana: i = nomor toko (1 sampai 70) 
-* n = jumlah toko 
+1. Membuat kolom pada C pada Excel dengan "Order Value".
 2. Mengisi Order Value: Pindahkan pointer pada sel C2, lalu ketik: = A2/71 Maka sel A2 menjadi: 1/71 atau 0,014 
 3. Mengisi sel C3 sampai C71 dengan mengkopi rumus sel C2. 
+
+![](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/Images/Distribusi-Probabilitas2.svg)
+
 4. Membuat kolom berisi nilai Z: Letakkan pointer pada sel D1, lalu ketik nilai Z untuk memberi judul sel D1. 
 5. Nilai Z dihitung dari kolom Order Value dengan rumus: NORMSINV(probability) Dimana: Probability adalah nilai pada kolom order (lihat kolom C) 
 6. Mengisi kolom nilai Z: Letakkan pointer pada sel D2, lalu ketik: =NORMSINV(C2) Yang berarti akan dihitung nilai Z untuk nilai probabilitas pada sel C2. 
