@@ -80,7 +80,10 @@ Untuk menyelesaikan persoalan ini, dibuat terkebih dahulu perhitungan tersendiri
 1. Tempatkan pointer di sel C1 dan ketik VARIANS POPULASI 
 2. Tempatkan Pointer C2 dan ketik AMOR  
 3. Tempatkan Pointer D2 dan ketik CHERRI 
-4. Menghitung varians populasi merk AMOR: Tempatkan pointer di sel C3 lalu keik rumus untuk menghitung varians populasi merk AMOR yang data sampelnya ada di sel A2 sampai dengan sel A36: =VARP(A2:A36) Hasil varians tersebut adalah 6,6814 dan terdapat di sel C3. 5. Menghitung varians populasi merk CHERRI: Tempatkan pointer di sel D3 lalu keik rumus untuk menghitung varians populasi merk AMOR yang data sampelnya ada di sel B2 sampai dengan sel B36: =VARP(B2:B36) Hasil varians tersebut adalah 9,5917 dan terdapat di sel D3. 
+4. Menghitung varians populasi merk AMOR: <br>
+Tempatkan pointer di sel C3 lalu keik rumus untuk menghitung varians populasi merk AMOR yang data sampelnya ada di sel A2 sampai dengan sel A36: =VARP(A2:A36) Hasil varians tersebut adalah 6,6814 dan terdapat di sel C3. 
+5. Menghitung varians populasi merk CHERRI: <br> 
+Tempatkan pointer di sel D3 lalu keik rumus untuk menghitung varians populasi merk AMOR yang data sampelnya ada di sel B2 sampai dengan sel B36: =VARP(B2:B36) Hasil varians tersebut adalah 9,5917 dan terdapat di sel D3. 
 
 
 
