@@ -56,6 +56,22 @@ Inferensi Terhadap Lebih Dari Dua Rata-Rata Populasi Untuk lebih dari dua rata-r
  
 Inferensi Untuk  Mengetahui Hubungan Antarvariabel Hubungan antar dua variabel menggunakan metode korelasi dan regresi sederhana. Hubungan antar lebih dari dua variabel menggunakan metode korelasi dan regresi berganda.
 
+#  Z-Test Untuk Dua Sampel 
+
+## Contoh Kasus 
+
+Sebuah perusahaan yang memproduksi dua buah produk, masing-masing merk AMOR dan CHERRI, melakukan promosi besar-besaran untuk memperkenalkan produk-produk tersebut di berbagai daerah. Setiap daerah mendapat promosi kedua merk tersebut lewat media cetak atau media elektronik. Manajer perusahaan ingin mengetahui apakah biaya promosi yang telah dikeluarkan untuk kedua produk tersebut sama atau ada perbedaan yang cukup besar. Untuk itu, dikumpulkan data (berupa sampel) biaya promosi kedua merek yang diambil dari 35 daerah yang berbeda, [Data disini](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/dataset/Amor-Cherri.xlsx?raw=true).
+
+| No |     AMOR      |  CHERRI       |
+| ---| ------------- | ------------- |
+|  1 |      25.8     |   28.9        |
+|  2 |      26.3     |   26.5        |
+|  3 |      26.5     |   27.8        |
+|... |      ...      |   ...         |
+| 35 |      21.5     |   31.5        |
+ 
+
+
 
 [**Distribusi Probabilitas**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/E~Distribusi-Probabilitas) **<<~>>** [**Goodness of Fit**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/G~Goodness-of-Fit)
 
