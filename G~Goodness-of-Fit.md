@@ -1,7 +1,7 @@
 test
 
 
-[**Inferensi Dua Populasi**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/I~Inferensi-Dua-Populasi) **<<~>>** [**Analisis Variansi**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/K~Analisis-Variansi)
+[**Statistik Inferensi**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/F~Statistik-Inferensi) **<<~>>** [**Analisis Variansi**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/H~Analisis-Variansi)
 
 # Penulis:
 Bakti Siregar, M.Sc <br>
