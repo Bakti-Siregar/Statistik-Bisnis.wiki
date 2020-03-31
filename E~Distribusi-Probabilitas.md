@@ -13,7 +13,7 @@ PT Maju Jaya, sebuah perusahaan retail, melakukan pendataan terhadap 70 toko “
 |       1	|      63.2     |
 |       2	|      66.5     |
 |       3	|      62.4     |
-|      ...      |      ....     |
+|      ...      |       ...     |
 |       70	|      77.7     |
 
 Untuk bisa mengambil berbagai keputusan berdasarkan pada data di atas, manajer PT Maju Terus  bermaksud menguji apakah data di atas berdistribusi normal atau tidak. 
