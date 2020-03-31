@@ -1,5 +1,3 @@
-# Statistik Inferensi 
-
 Setelah dilakukan uji terhadap suatu distribusi data, dan terbuktu bahwa data yang diuji berdistribusi normal atau mendekati suatu distribusi normal, maka selanjutnya dengan data tersebut bisa dilakukan berbagai inferensi dengan metode statistik parametrik. Jika distribusi data tidak berdistribusi normal, atau jauh dari kriteria distribusi normal, maka untuk inferensi digunakan metode statistik non parametrik. 
 
 ## Uji Hipotesis 
@@ -29,6 +27,34 @@ Hitung Nilai statistic hitung bergantung pada metode parametric yang digunakan. 
 
 Keputusan terhadap hipotesis di atas ditentukan dengan membandingkan nilai statistik  hitung dengan nilai kritis atau statistik tabel. 
 
+## Berbagai Metode Parametrik 
+
+Sistematika penggunaan metode-metode statistic parametric untuk diterapkan pada berbagai kasus yaitu: 
+
+### Inferensi terhadap Sebuah Rata-Rata Populasi
+
+* Sampel Besar <br>
+Dalam kasus dimana jumlah sampel yang diambil cukup besar atau varians populasi diketahui, maka bisa dipakai rumus z. Yang dimaksud dengan sampel besar, sebenarnya tidak ada ketentuan yang tepat batas besar kecilnya suatu sampel, namun sebagai pedoman, jumlah lebih dari 30 sudah bisa dianggap sampel yang besar. 
+
+* Sampel Kecil <br> 
+Jika sampel kecil dan varians populasi tidak diketahui, maka bisa digunakan rumus t. 
+ 
+### Inferensi Terhadap Dua Rata-Rata Populasi 
+
+* Sampel Besar <br> 
+Metode yang digunakan adalah z test yang dimodifikasi.
+
+* Sampel Kecil <br> 
+Metode yang digunakan adalah: t-test yang dimodifikasi, sampel bisa saling berhubungan (dependen) maupun tidak ada hubungannya (independen).
+
+## F test
+Inferensi Terhadap Lebih Dari Dua Rata-Rata Populasi Untuk lebih dari dua rata-rata, misalnya tiga jenis sampel,dipakai analisi ANOVA yang bisa terdiri atas: 
+
+* Anova satu faktor 
+* Anova dua faktor dengan replacement 
+* Anova dua faktor tanpa replacement 
+ 
+Inferensi Untuk  Mengetahui Hubungan Antarvariabel Hubungan antar dua variabel menggunakan metode korelasi dan regresi sederhana. Hubungan antar lebih dari dua variabel menggunakan metode korelasi dan regresi berganda.
 
 
 [**Distribusi Probabilitas**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/E~Distribusi-Probabilitas) **<<~>>** [**Goodness of Fit**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/G~Goodness-of-Fit)
