@@ -4,7 +4,7 @@ Setelah dilakukan uji terhadap suatu distribusi data, dan terbuktu bahwa data ya
 
 Dalam melakukan uji hipotesis, ada banyak faktor yang menentukan seperti apa sampel yang diambil, berjumlah banyak atau hanya sedikit, apakah standar deviasi diketahui, apakah varians populasi diketahui, apa metode parametrik yang dipakai dan sebagainya. 
  
-## Prosedur Uji Hipotesis:  
+Prosedur Uji Hipotesis:  
 
 ### 1. Menentukan H0 dan H1:
 * H0 adalah null hypothesis, 
@@ -31,7 +31,7 @@ Keputusan terhadap hipotesis di atas ditentukan dengan membandingkan nilai stati
 
 Sistematika penggunaan metode-metode statistic parametric untuk diterapkan pada berbagai kasus yaitu: 
 
-### Inferensi terhadap Sebuah Rata-Rata Populasi
+### 1. Inferensi terhadap Sebuah Rata-Rata Populasi
 
 * Sampel Besar <br>
 Dalam kasus dimana jumlah sampel yang diambil cukup besar atau varians populasi diketahui, maka bisa dipakai rumus z. Yang dimaksud dengan sampel besar, sebenarnya tidak ada ketentuan yang tepat batas besar kecilnya suatu sampel, namun sebagai pedoman, jumlah lebih dari 30 sudah bisa dianggap sampel yang besar. 
@@ -39,7 +39,7 @@ Dalam kasus dimana jumlah sampel yang diambil cukup besar atau varians populasi 
 * Sampel Kecil <br> 
 Jika sampel kecil dan varians populasi tidak diketahui, maka bisa digunakan rumus t. 
  
-### Inferensi Terhadap Dua Rata-Rata Populasi 
+### 2. Inferensi Terhadap Dua Rata-Rata Populasi 
 
 * Sampel Besar <br> 
 Metode yang digunakan adalah z test yang dimodifikasi.
