@@ -25,6 +25,8 @@ Langkah-Langkah Perhitungan Langkah pertama adalah data OMSET tersebut harus diu
 3. Pilih pengurutan secara menaik (Ascending).
 4. Tekan OK. 
 
+![](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/Images/Distribusi-Probabilitas1.svg)
+
 Untuk melakukan uji normalitas, data tersebut perlu dilengkapi dengan membuat data Z secara teoritis dengan langkah-langkah sebagai berikut: 
 
 1. Membuat kolom order value. Mengubah bilangan 1-70(nomor toko) menjadi order value dengan rumus: i/(n+1) dimana: i = nomor toko (1 sampai 70) n = jumlah toko 
@@ -49,6 +51,14 @@ Setelah data (omset toko pada kolom B) dan nilai Z teoritis untuk distribusi nor
 9. Step 5 berisi kelengkapan gambar, yaitu: Add a legend?, Chart title, Axis Tittle, Cateegory (X) Value (Y). 
 10. Tekan finish. 
  
+## Analisis Hasil 
+
+Untuk langkah ini, perlu diperhatikan bentuk kurva yang dihasilkan, apabila kurva mendekati garis lurus. Maka, data bisa dikatakan berdistribusi normal. 
+
+## Catatan:
+
+Jika data sudah berdistribusi normal, maka kemudian dapat dilakukan analisa Statistik Inferensi. 
+
 
 [**Proses Numerik**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/D~Proses-Numerik) **<<~>>** [**Estimasi Interval**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/F~Estimasi-Interval)
 
