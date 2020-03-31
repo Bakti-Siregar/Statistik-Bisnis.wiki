@@ -41,6 +41,8 @@ Untuk melakukan uji normalitas, data tersebut perlu dilengkapi dengan membuat da
 7. Jika ditekan Enter, hasil yang diperoleh adalah -2,1949 yang berarti nilai standarisasi (z) adalah -2,1949. 
 8. Mengisi sel D3 sampai D71 dengan mengkopi rumus sel D2. 
 
+![](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/Images/Distribusi-Probabilitas3.svg)
+
 Setelah data (omset toko pada kolom B) dan nilai Z teoritis untuk distribusi normal didapat, maka diuji normalitas dari data Omset dengan menggambar hubungan antara Omset (kolom B) dengan Z (kolom D) lewat menu Chart dari Excel. Langkah-langkahnya sebagai berikut: 
 
 1. Pilih menu Insert, lalu pilih Chart, pilih As New Sheet. 
