@@ -60,7 +60,7 @@ Inferensi Untuk  Mengetahui Hubungan Antarvariabel Hubungan antar dua variabel m
 
 ## Contoh Kasus 
 
-Sebuah perusahaan yang memproduksi dua buah produk, masing-masing merk AMOR dan CHERRI, melakukan promosi besar-besaran untuk memperkenalkan produk-produk tersebut di berbagai daerah. Setiap daerah mendapat promosi kedua merk tersebut lewat media cetak atau media elektronik. Manajer perusahaan ingin mengetahui apakah biaya promosi yang telah dikeluarkan untuk kedua produk tersebut sama atau ada perbedaan yang cukup besar. Untuk itu, dikumpulkan data (berupa sampel) biaya promosi kedua merek yang diambil dari 35 daerah yang berbeda, [Data disini](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/dataset/Amor-Cherri.xlsx?raw=true).
+Sebuah perusahaan yang memproduksi dua buah produk, masing-masing merk AMOR dan CHERRI, melakukan promosi besar-besaran untuk memperkenalkan produk-produk tersebut di berbagai daerah. Setiap daerah mendapat promosi kedua merk tersebut lewat media cetak atau media elektronik. Manajer perusahaan ingin mengetahui apakah biaya promosi yang telah dikeluarkan untuk kedua produk tersebut sama atau ada perbedaan yang cukup besar. Untuk itu, dikumpulkan data (berupa sampel) biaya promosi kedua merek yang diambil dari 35 daerah yang berbeda, 
 
 | No |     AMOR      |  CHERRI       |
 | ---| ------------- | ------------- |
@@ -70,6 +70,17 @@ Sebuah perusahaan yang memproduksi dua buah produk, masing-masing merk AMOR dan 
 |... |      ...      |   ...         |
 | 35 |      21.5     |   31.5        |
  
+
+## [Data disini](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/dataset/Amor-Cherri.xlsx?raw=true).
+
+## Langkah-Langkah Perhitungan Mencari Varians Populasi (σ2): 
+
+Untuk menyelesaikan persoalan ini, dibuat terkebih dahulu perhitungan tersendiri untuk mencari varians populasi (σ2) untuk biaya promosi AMOR dan CHERRI dengan langkah-langkah sebagai berikut: 
+
+1. Tempatkan pointer di sel C1 dan ketik VARIANS POPULASI 
+2. Tempatkan Pointer C2 dan ketik AMOR  
+3. Tempatkan Pointer D2 dan ketik CHERRI 
+4. Menghitung varians populasi merk AMOR: Tempatkan pointer di sel C3 lalu keik rumus untuk menghitung varians populasi merk AMOR yang data sampelnya ada di sel A2 sampai dengan sel A36: =VARP(A2:A36) Hasil varians tersebut adalah 6,6814 dan terdapat di sel C3. 5. Menghitung varians populasi merk CHERRI: Tempatkan pointer di sel D3 lalu keik rumus untuk menghitung varians populasi merk AMOR yang data sampelnya ada di sel B2 sampai dengan sel B36: =VARP(B2:B36) Hasil varians tersebut adalah 9,5917 dan terdapat di sel D3. 
 
 
 
