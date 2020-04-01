@@ -45,7 +45,7 @@ Untuk melakukan uji normalitas, data tersebut perlu dilengkapi dengan membuat da
 
 Setelah data (omset toko pada kolom B) dan nilai Z teoritis untuk distribusi normal didapat, maka diuji normalitas dari data Omset dengan menggambar hubungan antara Omset (kolom B) dengan Z (kolom D) lewat menu Chart dari Excel. Langkah-langkahnya sebagai berikut: 
 
-1. Step 1: inputlah pada kolom E (data Omset) dan kolom D (data nilai Z), maka ketik: D2:E71 Perhatikan tanda data OMSET yang digunakan pada kolom E.
+1. Step 1: inputlah pada kolom E dengan nama Variabel OMSET, yang menggunakan data sama dengan (data Omset) dan kolom D (data nilai Z). Kemudian Bloklah data: D2:E71.  
 2. Step 2: memilih tipe gambar (chart tipe). Pilih tipe XY(Scatter) lalu tekan next untuk melanjutkan step 3. 
 3. Step selanjutnya meminta detail grafik XY. 
 4. Step selanjutnya mengisi: Data Series: Isi dengan pilihan Column. Use First: isi dengan 1 untuk column karena dimulai dari kolom pertama. Use First: Isi dengan 1 Rows, karena data dimulai dari baris pertama. 
