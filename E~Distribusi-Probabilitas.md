@@ -6,7 +6,7 @@ Hal ini sangat penting, karena jika ternyata data tersebut jauh dari asumsi sebu
 
 ## Contoh Kasus 
 
-PT Maju Jaya, sebuah perusahaan retail, melakukan pendataan terhadap 70 toko “Maju Terus” [klik disini](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/dataset/Maju-Terus.xlsx?raw=true) yang tersebar di berbagai daerah. Berikut adalah data omset (dalam juta rupiah/bulan) seluruh toko dalam jaringan retailnya: 
+PT Maju Jaya, sebuah perusahaan retail, melakukan pendataan terhadap 70 toko “Maju Terus” [Datanya klik disini](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/dataset/Maju-Terus.xlsx?raw=true) yang tersebar di berbagai daerah. Berikut adalah data omset (dalam juta rupiah/bulan) seluruh toko dalam jaringan retailnya: 
 
 | No Toko       |     Omset     | 
 | ------------- | ------------- |
