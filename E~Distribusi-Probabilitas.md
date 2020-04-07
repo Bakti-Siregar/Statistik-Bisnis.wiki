@@ -47,9 +47,8 @@ Setelah data (omset toko pada kolom B) dan nilai Z teoritis untuk distribusi nor
 
 1. Step 1: inputlah pada kolom E dengan nama Variabel OMSET, yang menggunakan data sama dengan (data Omset) dan kolom D (data nilai Z). Kemudian Bloklah data: D2:E71.  
 2. Step 2: memilih tipe gambar (chart tipe). Pilih tipe XY(Scatter) lalu tekan next untuk melanjutkan step 3. 
-3. Step selanjutnya meminta detail grafik XY. 
-4. Step 4 berisi kelengkapan gambar, yaitu: Add a legend?, Chart title, Axis Tittle, Cateegory (X) Value (Y). 
-5. Tekan finish. 
+3. Step 3 berisi kelengkapan gambar, yaitu: Add a legend?, Chart title, Axis Tittle, Cateegory (X) Value (Y). 
+4. Tekan finish. 
  
 ## Analisis Hasil 
 
