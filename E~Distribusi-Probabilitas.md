@@ -49,7 +49,9 @@ Setelah data (omset toko pada kolom B) dan nilai Z teoritis untuk distribusi nor
 2. Step 2: memilih tipe gambar (chart tipe). Pilih tipe XY(Scatter) lalu tekan next untuk melanjutkan step 3. 
 3. Step 3 berisi kelengkapan gambar, yaitu: Add a legend?, Chart title, Axis Tittle, Cateegory (X) Value (Y). 
 4. Tekan finish. 
- 
+
+![](https://github.com/Bakti-Siregar/Statistik-Bisnis/blob/master/Images/Distribusi-Probabilitas4.svg)
+
 ## Analisis Hasil 
 
 Untuk langkah ini, perlu diperhatikan bentuk kurva yang dihasilkan, apabila kurva mendekati garis lurus. Maka, data bisa dikatakan berdistribusi normal. 
