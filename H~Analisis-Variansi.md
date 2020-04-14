@@ -1,4 +1,22 @@
-Sorry, This topic is On Progress
+Sebelum kita mempelajari Analisis Variansi (ANOVA), ada baiknya kita review terlebih dahulu Uji-F dan Uji-T. Kedua pengujian ini biasa digunakan dalam model **ANOVA** untuk melihat bagaimanakah pengaruh semua variabel bebasnya secara bersama-sama terhadap variabel terikatnya. Atau untuk menguji apakah model regresi yang kita buat baik/signifikan atau tidak baik/non signifikan. Dalam artikel ini dijelaskan menerapkan [Uji-F dan Uji-T](https://github.com/Bakti-Siregar/Statistik-Bisnis/raw/master/dataset/Uji-F%20dan%20Uji-T.xlsx) dalam penelitian. Jika suatu model dinyatakan signifikan maka model bisa digunakan untuk prediksi/peramalan, sebaliknya jika non/tidak signifikan maka **Model Regresi** tidak bisa digunakan untuk peramalan.
+
+## Uji F
+
+Pengujian ini dapat dilakukan dengan membandingkan F-hitung dengan F-tabel dalam Excel, jika F-hitung > dari F-tabel, (Ho di tolak Ha diterima).Dan sebaliknya jika F-hitung < F-tabel.
+
+## Uji-T
+
+Juga dikenal sebagai uji parsial, yaitu untuk menguji bagaimana pengaruh masing-masing variabel bebasnya secara sendiri-sendiri terhadap variabel terikatnya. Uji ini dapat dilakukan dengan mambandingkan T-hitung dengan T-tabel atau bisa diganti dengan Uji metode Stepwise.
+
+Pertanyaannya, sebenarnya apakah yang dimaksud dengan Uji-F dan Uji-T tersebut? Di atas kita telah pelajari sebagian dari yang dimaksud untuk menjawab pertanyaan ini. Namun perlu saya jelaskan lagi bahwa sebenarnya Uji-F dan Uji-T itu tidak hanya sebatas dari apa yang telah dibahas di atas, dimana di atas membahas tentang Uji-F dan Uji-T dalam konteks analisis regresi linear. Namun dalam konteks yang lain, bisa jadi ada dalam berbagai jenis analisis, misalnya Uji ANOVA, ANCOVA, MANOVA juga terdapat nilai F. Dan pada uji beda 2 sampel berpasangan, yaitu paired t-test dan uji beda 2 sampel bebas, yaitu independen T-test, juga ada nilai T.
+
+## Perbedaan Uji-F dan Uji-T
+
+Jadi kesimpulannya: bahwa Uji-F adalah uji yang mengukur besarnya perbedaan variance antara kedua atau beberapa kelompok. Sedangkan Uji-T adalah uji yang mengukur perbedaan dua atau beberapa Mean antar kelompok.
+
+Dalam Uji-F dikenal istilah F-hitung dan F-tabel dalam file Excel seperti yang telah dibahas di atas. F-hitung adalah nilai F hasil perhitungan analisis, yang kemudian nilainya akan dibandingkan dengan F-tabel pada Numerator dan Denumerator tertentu. Numerator disebut juga dengan Degree of Freedom 1, sedangkan Denumerator adalah Degree of Freedom 2. Misalnya pada Regresi Linear, Nilai Denumerator adalah jumlah sampel dikurangi jumlah variabel bebas dikurangi 1. Sedangkan nilai Numerator adalah jumlah variabel bebas. Untuk lebih jelasnya, silahkan pelajari tentang F-tabel dalam Excel.
+
+Sama halnya dengan F-hitung, T-Tabel juga digunakan untuk mengukur tingkat signifikansi sebuah analisis. Namun bedanya, T-tabel tidak mengenal istilah Numerator dan Denumerator, yang ada hanyalah nilai T pada Degree Of Freedom tertentu. Misalnya pada Uji Paired T-test, Degree of Freedom sebesar jumlah observasi pada kedua kelompok. Sedangkan pada Independen T-test, degree of freedom adalah sebesar jumlah sampel.
 
 
 [**Goodness of Fit**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/G~Goodness-of-Fit) **<<~>>** [**Metode Non-parametrik**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/I~Metode-Non-parametrik)
