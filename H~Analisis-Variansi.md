@@ -18,6 +18,15 @@ Dalam Uji-F dikenal istilah F-hitung dan F-tabel dalam file Excel seperti yang t
 
 Sama halnya dengan F-hitung, T-Tabel juga digunakan untuk mengukur tingkat signifikansi sebuah analisis. Namun bedanya, T-tabel tidak mengenal istilah Numerator dan Denumerator, yang ada hanyalah nilai T pada Degree Of Freedom tertentu. Misalnya pada Uji Paired T-test, Degree of Freedom sebesar jumlah observasi pada kedua kelompok. Sedangkan pada Independen T-test, degree of freedom adalah sebesar jumlah sampel.
 
+## ANOVA
+
+Analisis Variansi dibagi menjadi dua bagian yakni One-Way Anova dan Two-Way Anova, untuk memahami lebih lanjut silahkan klik topik berikut: 
+
+* [One-Way Anova]()
+* [Two-Way Anova]()
+
+Sorry the topic still on progress 
+
 
 [**Goodness of Fit**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/G~Goodness-of-Fit) **<<~>>** [**Metode Non-parametrik**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/I~Metode-Non-parametrik)
 
