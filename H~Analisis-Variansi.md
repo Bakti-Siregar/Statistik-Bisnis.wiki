@@ -29,6 +29,7 @@ Perlu saya tekankan bahwa Analisis Variansi dibagi menjadi dua bagian yakni One-
 * [One-Way Anova]()
 * [Two-Way Anova]()
 
+<br>
 
 [**Goodness of Fit**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/G~Goodness-of-Fit) **<<~>>** [**Multivariat ANOVA**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/I~Multivariat-ANOVA)
 
