@@ -1,4 +1,4 @@
-test
+On Progress
 
 
 [**Analisis Variansi**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/H~Analisis-Variansi) **<<~>>** [**Regresi Linier Sederhana**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/J~Regresi-Linier-Sederhana)
