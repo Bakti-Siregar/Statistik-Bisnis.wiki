@@ -2,7 +2,7 @@ On Progress
 
 
 
-[**Metode Non-parametrik**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/I~Metode-Non-parametrik) **<<~>>** [**Regresi Linier Berganda**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/K~Regresi-Linier-Berganda)
+[**Metode Non-parametrik**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/I~Metode-Non-parametrik) **<< Sebelumnya ~ Selanjutnya >>** [**Regresi Linier Berganda**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/K~Regresi-Linier-Berganda)
 
 # Penulis:
 Bakti Siregar, M.Sc <br>
