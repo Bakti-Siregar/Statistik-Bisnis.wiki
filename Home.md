@@ -8,7 +8,7 @@
 * [Statistik Inferensi](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/F~Statistik-Inferensi)
 * [Goodness of Fit](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/G~Goodness-of-Fit)
 * [Analisis Variansi](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/H~Analisis-Variansi)
-* [Metode Non-parametrik](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/I~Metode-Non-parametrik)
+* [Multivariat ANOVA](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/I~Multivariat-ANOVA)
 * [Regresi Linier Sederhana](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/J~Regresi-Linier-Sederhana)
 * [Regresi Linier Berganda](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/K~Regresi-Linier-Berganda)
 
