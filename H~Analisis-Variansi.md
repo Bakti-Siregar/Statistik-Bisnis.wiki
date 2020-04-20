@@ -29,14 +29,6 @@ Perlu saya tekankan bahwa Analisis Variansi dibagi menjadi dua bagian yakni One-
 * [One-Way Anova]()
 * [Two-Way Anova]()
 
-## Multi-variate ANOVA (MANOVA) 
-
-Sampai sekarang, kita membuat kesimpulan tentang kinerja siswa berdasarkan hanya satu tes. Mungkinkah ada kemungkinan bahwa perlakuan musik membantu meningkatkan hasil mata pelajaran seperti matematika tetapi akan mempengaruhi hasil yang merugikan untuk mata pelajaran teoritis seperti sejarah?
-
-Bagaimana kita bisa yakin bahwa perawatan tidak akan bias dalam kasus seperti itu? Jadi sekali lagi, kita mengambil dua kelompok siswa yang dipilih secara acak dari kelas dan subjek masing-masing kelompok ke satu jenis lingkungan musik, yaitu, musik konstan dan tidak ada musik. Tetapi sekarang, coba kita berpikir untuk melakukan dua tes (matematika dan sejarah), bukan hanya satu. Dengan cara ini kita dapat yakin tentang bagaimana pengobatan akan bekerja untuk berbagai jenis mata pelajaran.
-
-Kita dapat mengatakan bahwa satu IDV / faktor (musik) akan memengaruhi dua variabel dependen (skor matematika dan skor sejarah) sekarang. Masalah seperti ini muncul di bawah kasus multivarian dan teknik yang akan kita gunakan untuk menyelesaikannya dikenal sebagai MANOVA. Di sini, kami akan mengerjakan kasus spesifik yang disebut satu faktor MANOVA. Sekarang mari kita lihat bagaimana data kami terlihat:
-
 
 [**Goodness of Fit**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/G~Goodness-of-Fit) **<<~>>** [**Metode Non-parametrik**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/I~Metode-Non-parametrik)
 
