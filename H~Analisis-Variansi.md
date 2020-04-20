@@ -20,14 +20,13 @@ Sama halnya dengan F-hitung, T-Tabel juga digunakan untuk mengukur tingkat signi
 
 ## [Analisis Variansi (ANOVA)](https://github.com/Bakti-Siregar/Statistik-Bisnis/raw/master/dataset/ANOVA.xlsx)
 
-Anova adalah sebuah analisis statistik yang menguji perbedaan rerata antar grup. Grup disini bisa berarti kelompok atau jenis perlakuan. Anova ditemukan dan diperkenalkan oleh seorang ahli statistik bernama Ronald Fisher.
+**Anova** adalah sebuah analisis statistik yang menguji perbedaan rerata antar grup. Grup disini bisa berarti kelompok atau jenis perlakuan. Anova ditemukan dan diperkenalkan oleh seorang ahli statistik bernama Ronald Fisher.
 
 Anova merupakan singkatan dari Analysis of variance. Merupakan prosedur uji statistik yang mirip dengan t-test. Namun kelebihan dari Anova adalah dapat menguji perbedaan lebih dari dua kelompok. Berbeda dengan independent sample t-test yang hanya bisa menguji perbedaan rerata dari dua kelompok saja.
 
-Kegunaan Anova
-Anova digunakan sebagai alat analisis untuk menguji hipotesis penelitian yang mana menilai adakah perbedaan rerata antara kelompok. Hasil akhir dari analisis ANOVA adalah nilai F-test atau F-hitung. Nilai F Hitung ini yang nantinya akan dibandingkan dengan nilai pada tabel-f. Jika nilai f hitung lebih dari f-tabel, maka dapat disimpulkan bahwa menerima H1 dan menolak H0 atau yang berarti ada perbedaan bermakna rerata pada semua kelompok.
+**Anova digunakan** sebagai alat analisis untuk menguji hipotesis penelitian yang mana menilai adakah perbedaan rerata antara kelompok. Hasil akhir dari analisis ANOVA adalah nilai F-test atau F-hitung. Nilai F Hitung ini yang nantinya akan dibandingkan dengan nilai pada tabel-f. Jika nilai f hitung lebih dari f-tabel, maka dapat disimpulkan bahwa menerima H1 dan menolak H0 atau yang berarti ada perbedaan bermakna rerata pada semua kelompok.
 
-Analisis ANOVA sering digunakan pada penelitian eksperimen dimana terdapat beberapa perlakuan. Peneliti ingin menguji, apakah ada perbedaan bermakna antar perlakuan tersebut.
+**Analisis ANOVA** sering digunakan pada penelitian eksperimen dimana terdapat beberapa perlakuan. Peneliti ingin menguji, apakah ada perbedaan bermakna antar perlakuan tersebut.
 
 **Contoh:** Pertimbangkan seandainya kita memiliki tiga kemungkinan perawatan medis untuk diterapkan pada pasien dengan penyakit serupa. Setelah mendapatkan hasil tes, satu pendekatan adalah mengasumsikan bahwa perawatan yang membutuhkan waktu paling sedikit untuk menyembuhkan pasien adalah yang terbaik dibanding perawatan medis lainya. Bagaimana jika beberapa dari pasien ini sudah sembuh, atau jika ada obat lain yang ternyata mempengaruhi penyembuhan pasien? Untuk membuat keputusan yang percaya diri dan andal, tentu dibutuhkan bukti untuk mendukung pendekatan asumsi-asumsi yang ada. Di sinilah konsep ANOVA berperan.
 
