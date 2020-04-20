@@ -180,7 +180,7 @@ Untuk contoh penggunaan Statistik Deskriptif di Excel ini dapat di download [dis
 
 
 
-[**Data Kuantitatif**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/C~Data-Kuantitatif) **<<~>>** [**Distribusi Probabilitas**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/E~Distribusi-Probabilitas)
+[**Data Kuantitatif**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/C~Data-Kuantitatif) **<< Sebelumnya ~ Selanjutnya >>** [**Distribusi Probabilitas**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/E~Distribusi-Probabilitas)
 
 # Penulis:
 Bakti Siregar, M.Sc <br>
