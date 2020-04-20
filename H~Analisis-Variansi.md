@@ -31,7 +31,7 @@ Perlu saya tekankan bahwa Analisis Variansi dibagi menjadi dua bagian yakni One-
 
 <br>
 
-[**Goodness of Fit**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/G~Goodness-of-Fit) **<<Previous ~ Next>>** [**Multivariat ANOVA**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/I~Multivariat-ANOVA)
+[**Goodness of Fit**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/G~Goodness-of-Fit) **<< Sebelumnya ~ Selanjutnya >>** [**Multivariat ANOVA**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/I~Multivariat-ANOVA)
 
 # Penulis:
 Bakti Siregar, M.Sc <br>
