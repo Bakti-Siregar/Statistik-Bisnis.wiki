@@ -10,8 +10,9 @@ Uji goodness of fit yang biasa digunakan dalam statistik adalah:
 * **Shipiro-Wilk:** Tes ini menghitung nilai W yang akan memberi tahu Anda jika sampel acak berasal dari populasi yang berdistribusi normal. Tes ini direkomendasikan untuk sampel hingga n = 2000 (Saya tidak memberikan contoh untuk ini, silahkan temukan referensinya).
 * **[Analisis Variansi (Anova)](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/H~Analisis-Variansi)**: Untuk mendeteksi variansi sebaran data yang mungkin saja merupakan jumlah kuadrat yang tidak sesuai (Ini akan kita, bahas dipertemuan selanjutnya).
 
+<br>
 
-[**Statistik Inferensi**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/F~Statistik-Inferensi) **<<~>>** [**Analisis Variansi**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/H~Analisis-Variansi)
+[**Statistik Inferensi**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/F~Statistik-Inferensi) **<< Sebelumnya ~ Selanjutnya >>** [**Analisis Variansi**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/H~Analisis-Variansi)
 
 # Penulis:
 Bakti Siregar, M.Sc <br>
