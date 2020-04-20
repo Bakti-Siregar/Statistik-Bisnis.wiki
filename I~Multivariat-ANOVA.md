@@ -1,7 +1,7 @@
 On Progress
 
 
-[**Analisis Variansi**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/H~Analisis-Variansi) **<<~>>** [**Regresi Linier Sederhana**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/J~Regresi-Linier-Sederhana)
+[**Analisis Variansi**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/H~Analisis-Variansi) **<< Sebelumnya ~ Selanjutnya >>** [**Regresi Linier Sederhana**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/J~Regresi-Linier-Sederhana)
 
 # Penulis:
 Bakti Siregar, M.Sc <br>
