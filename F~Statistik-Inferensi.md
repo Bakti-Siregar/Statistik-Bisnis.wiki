@@ -129,7 +129,7 @@ Langkah analisis:
 Dengan membandingkan z tabel dan z hitung: Karena z hitung kurang dari z tabel, maka H0 diterima, artinya tidak ada perbedaan yang nyata antara biaya promosi merk AMOR dengan biaya promosi merk CHERRI. <br>
 Dengan melihat nilai probabilitas (P-value): Karena P-value hasil perhitungan dari computer lebih dari 0,05, maka H0 diterima, artinya tidak ada perbedaan yang nyata antara rata-rata biaya promosi merk AMOR dengan rata-rata biaya promosi merk CHERRI.
 
-[**Distribusi Probabilitas**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/E~Distribusi-Probabilitas) **<<~>>** [**Goodness of Fit**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/G~Goodness-of-Fit)
+[**Distribusi Probabilitas**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/E~Distribusi-Probabilitas) **<< Sebelumnya ~ Selanjutnya >>** [**Goodness of Fit**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/G~Goodness-of-Fit)
 
 # Penulis:
 Bakti Siregar, M.Sc <br>
