@@ -220,7 +220,7 @@ df[3,2]                                          # ambil df pada baris 3 dan kol
 Berbicara tentang data frame lebih dalam akan dibahas pada pebahasan Statistik Bisnis Lanjut. Untuk mengintip materinya silahkan klik [disini](https://github.com/Bakti-Siregar/Metodologi_Penelitian/wiki/B.-Interface-Data).
 
 
-[**Home**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki) **<<~>>** [**Data Kualitatif**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/B~Data-Kualitatif)
+[**Home**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki) **<< Sebelumnya ~ Selanjutnya >>** [**Data Kualitatif**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/B~Data-Kualitatif)
 
 # Penulis:
 Bakti Siregar, M.Sc <br>
