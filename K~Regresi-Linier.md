@@ -1,7 +1,7 @@
 On Progress
 
 
-[**Regresi Linier Sederhana**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/M~Regresi-Linier-Sederhana) **<<~>>** [**Home**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki)
+[**Metode Nonparametrik**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/J~Metode-Nonparametrik) **<<~>>** [**Home**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki)
 
 # Penulis:
 Bakti Siregar, M.Sc <br>
