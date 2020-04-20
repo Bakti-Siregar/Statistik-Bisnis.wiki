@@ -61,7 +61,7 @@ Untuk langkah ini, perlu diperhatikan bentuk kurva yang dihasilkan, apabila kurv
 Jika data sudah berdistribusi normal, maka kemudian dapat dilakukan analisa Statistik Inferensi. 
 
 
-[**Statistik Deskriptif**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/D~Statistik-Deskriptif) **<<~>>** [**Statistik Inferensi**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/F~Statistik-Inferensi)
+[**Statistik Deskriptif**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/D~Statistik-Deskriptif) **<< Sebelumnya ~ Selanjutnya >>** [**Statistik Inferensi**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/F~Statistik-Inferensi)
 
 # Penulis:
 Bakti Siregar, M.Sc <br>
