@@ -2,7 +2,7 @@ On Progress
 
 
 
-[**Metode Nonparametrik**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/I~Metode-Nonparametrik) **<< Sebelumnya ~ Selanjutnya >>** [**Regresi Linier**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/K~Regresi-Linier)
+[**Multivariat ANOVA**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/I~Multivariat-ANOVA) **<< Sebelumnya ~ Selanjutnya >>** [**Regresi Linier**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/K~Regresi-Linier)
 
 # Penulis:
 Bakti Siregar, M.Sc <br>
