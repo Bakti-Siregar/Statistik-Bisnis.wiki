@@ -146,7 +146,7 @@ tapply(data$Pendapatan.Mingguan.Kotor,
 4. Buatlah grafik batang untuk memperlihatkan pendapatan mingguan rata-rata dan jumlah karyawan disetiap kota!
 
 
-[**Pendahuluan R**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/A~Pendahuluan-R) **<<~>>** [**Data Kuantitatif**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/C~Data-Kuantitatif)
+[**Pendahuluan R**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/A~Pendahuluan-R) **<< Sebelumnya ~ Selanjutnya >>** [**Data Kuantitatif**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/C~Data-Kuantitatif)
 
 # Penulis:
 Bakti Siregar, M.Sc <br>
