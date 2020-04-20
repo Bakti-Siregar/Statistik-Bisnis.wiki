@@ -1,7 +1,7 @@
 On Progress
 
 
-[**Metode Nonparametrik**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/J~Metode-Nonparametrik) **<<~>>** [**Home**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki)
+[**Metode Nonparametrik**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/J~Metode-Nonparametrik) **<<Sebelumnya ~ Kembali ke>>** [**Home**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki)
 
 # Penulis:
 Bakti Siregar, M.Sc <br>
