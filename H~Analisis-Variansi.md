@@ -10,7 +10,7 @@ Juga dikenal sebagai uji parsial, yaitu untuk menguji bagaimana pengaruh masing-
 
 Pertanyaannya, sebenarnya apakah yang dimaksud dengan Uji-F dan Uji-T tersebut? Di atas kita telah pelajari sebagian dari yang dimaksud untuk menjawab pertanyaan ini. Namun perlu saya jelaskan lagi bahwa sebenarnya Uji-F dan Uji-T itu tidak hanya sebatas dari apa yang telah dibahas di atas, dimana di atas membahas tentang Uji-F dan Uji-T dalam konteks analisis regresi linear. Namun dalam konteks yang lain, bisa jadi ada dalam berbagai jenis analisis, misalnya Uji ANOVA, ANCOVA, MANOVA juga terdapat nilai F. Dan pada uji beda 2 sampel berpasangan, yaitu paired t-test dan uji beda 2 sampel bebas, yaitu independen T-test, juga ada nilai T.
 
-## Perbedaan [Uji-F dan Uji-T](https://github.com/Bakti-Siregar/Statistik-Bisnis/raw/master/dataset/Uji-F%20dan%20Uji-T.xlsx)
+## [Perbedaan Uji-F dan Uji-T](https://github.com/Bakti-Siregar/Statistik-Bisnis/raw/master/dataset/Uji-F%20dan%20Uji-T.xlsx)
 
 Jadi kesimpulannya: bahwa Uji-F adalah uji yang mengukur besarnya perbedaan variance antara kedua atau beberapa kelompok. Sedangkan Uji-T adalah uji yang mengukur perbedaan dua atau beberapa Mean antar kelompok.
 
