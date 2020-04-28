@@ -6,7 +6,7 @@ Berikut adalah topic yang akan dibahas dalam MANOVA [Klik disini](https://github
 
 * Konsep Dasar MANOVA
 * One-Way MANOVA
-* One-Way MANOVA
+* Two-Way MANOVA
 * Latihan
 
 [**Analisis Variansi**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/H~Analisis-Variansi) **<< Sebelumnya ~ Selanjutnya >>** [**Metode Nonparametrik**](https://github.com/Bakti-Siregar/Statistik-Bisnis/wiki/J~Metode-Nonparametrik)
