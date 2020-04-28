@@ -2,7 +2,7 @@ Dalam kasus data yang univariat, kita memperluas hasil pengujian hipotesis dua-s
 
 Seperti dipertemuan sebelumnya saya sudah sampaikan bahwa ANOVA adalah analisis yang hanya berhubungan dengan satu variabel dependen. Sedangkan, MANOVA adalah perluasan dari ANOVA ketika beberapa variabel dependen perlu dianalisis. Ini sangat berguna ketika variabel dependen yang saling berkorelasi.
 
-Berikut adalah topic yang akan dibahas dalam MANOVA [Klik disini]():
+Berikut adalah topic yang akan dibahas dalam MANOVA [Klik disini](https://github.com/Bakti-Siregar/Statistik-Bisnis/raw/master/dataset/MANOVA.xlsx):
 
 * Konsep Dasar MANOVA
 * One-Way MANOVA
